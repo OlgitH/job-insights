@@ -1,8 +1,8 @@
 [
   {
     "category": "Green",
-    "vacancies": 12,
-    "friction": 37.1,
+    "vacancies": 11,
+    "friction": 38.9,
     "target": 95,
     "jobs": [
       {
@@ -10,133 +10,119 @@
         "company": "Aira",
         "salary_min": 34261.72,
         "salary_max": 34261.72,
-        "days_on_market": 2
+        "days_on_market": 3
       },
       {
         "title": "ASHP Engineer",
         "company": "ACCELERATED PEOPLE MANAGEMENT LTD",
         "salary_min": 50000.0,
         "salary_max": 50000.0,
-        "days_on_market": 3
+        "days_on_market": 4
       },
       {
         "title": "ASHP Engineer",
         "company": "Accelerated People Management",
         "salary_min": 45000.0,
         "salary_max": 50000.0,
-        "days_on_market": 4
+        "days_on_market": 5
       },
       {
         "title": "Solar PV Electrician \u2013 Exeter / Bristol",
         "company": "Otovo",
         "salary_min": 38000.0,
         "salary_max": 43000.0,
-        "days_on_market": 17
+        "days_on_market": 18
       },
       {
         "title": "Senior Solar PV Engineer \u2013 Exeter / Bristol",
         "company": "Otovo",
         "salary_min": 44000.0,
         "salary_max": 50000.0,
-        "days_on_market": 17
+        "days_on_market": 18
       },
       {
         "title": "Renewables Supervisor",
         "company": "Mark May",
         "salary_min": 51000.0,
         "salary_max": 51000.0,
-        "days_on_market": 23
+        "days_on_market": 24
       },
       {
         "title": "Site Manager - High-Rise Retrofit",
         "company": "Howells Solutions Limited",
         "salary_min": 64304.16,
         "salary_max": 64304.16,
-        "days_on_market": 24
+        "days_on_market": 25
       },
       {
         "title": "Site Manager - High-Rise Retrofit",
         "company": "Howells Solutions Limited",
         "salary_min": 56066.29,
         "salary_max": 56066.29,
-        "days_on_market": 25
+        "days_on_market": 26
       },
       {
         "title": "Site Manager - High-Rise Retrofit",
         "company": "Howells Solutions Limited",
         "salary_min": 61395.64,
         "salary_max": 61395.64,
-        "days_on_market": 25
-      },
-      {
-        "title": "Renewables Supervisor",
-        "company": "Mark May",
-        "salary_min": 50000.0,
-        "salary_max": 50000.0,
-        "days_on_market": 28
+        "days_on_market": 26
       },
       {
         "title": "Renewable Energy Service and Repair Engineer",
         "company": "Sureserve",
         "salary_min": 45556.02,
         "salary_max": 45556.02,
-        "days_on_market": 39
+        "days_on_market": 40
       },
       {
         "title": "Associate Renewable Energy Design Engineer",
         "company": "Stantec",
         "salary_min": 64896.64,
         "salary_max": 64896.64,
-        "days_on_market": 238
+        "days_on_market": 239
       }
     ]
   },
   {
     "category": "Software/Tech",
-    "vacancies": 78,
-    "friction": 39.4,
+    "vacancies": 79,
+    "friction": 39.7,
     "target": 70,
     "jobs": [
+      {
+        "title": "Senior Embedded Software Engineer",
+        "company": "ZENOVO LTD",
+        "salary_min": 74999.0,
+        "salary_max": 74999.0,
+        "days_on_market": 0
+      },
       {
         "title": "C++ Software Engineer",
         "company": "Certain Advantage",
         "salary_min": 135200.0,
         "salary_max": 135200.0,
-        "days_on_market": 0
+        "days_on_market": 1
       },
       {
         "title": "Software Developer Placement Programme \u2013 No experience needed",
         "company": "IT Online Learning",
         "salary_min": 65000.0,
         "salary_max": 65000.0,
-        "days_on_market": 0
-      },
-      {
-        "title": "Software Engineering Manager",
-        "company": "Sanderson Recruitment",
-        "salary_min": 95000.0,
-        "salary_max": 95000.0,
-        "days_on_market": 0
-      },
-      {
-        "title": "OT Cybersecurity Consultant",
-        "company": "Jacobs",
-        "salary_min": 49471.25,
-        "salary_max": 49471.25,
-        "days_on_market": 0
+        "days_on_market": 1
       },
       {
         "title": "OT Cybersecurity Consultant (Managed Cyber Services)",
         "company": "Jacobs",
         "salary_min": 53597.43,
         "salary_max": 53597.43,
-        "days_on_market": 0
+        "days_on_market": 1
       },
       {
-        "title": "Developer",
-        "company": "Computershare",
-        "salary_min": 39509.57,
-        "salary_max": 39509.57,
+        "title": "OT Cybersecurity Consultant",
+        "company": "Jacobs",
+        "salary_min": 49471.25,
+        "salary_max": 49471.25,
         "days_on_market": 1
       },
       {
@@ -144,90 +130,97 @@
         "company": "Ballantyne Technology Limited",
         "salary_min": 45000.0,
         "salary_max": 55000.0,
-        "days_on_market": 1
-      },
-      {
-        "title": "C++ Software Engineer",
-        "company": "Certain Advantage",
-        "salary_min": 135200.0,
-        "salary_max": 135200.0,
-        "days_on_market": 1
-      },
-      {
-        "title": "Python Developer",
-        "company": "ARM",
-        "salary_min": 45000.0,
-        "salary_max": 80000.0,
-        "days_on_market": 1
-      },
-      {
-        "title": "Senior Java and Angular Developer",
-        "company": "Queen Square Recruitment Ltd",
-        "salary_min": 20800.0,
-        "salary_max": 31200.0,
-        "days_on_market": 1
-      },
-      {
-        "title": "Senior Software Engineer",
-        "company": "Rise Technical Recruitment",
-        "salary_min": 50000.0,
-        "salary_max": 60000.0,
-        "days_on_market": 1
+        "days_on_market": 2
       },
       {
         "title": "Software Developer",
         "company": "Ballantyne Technology Associates Ltd",
         "salary_min": 45000.0,
         "salary_max": 55000.0,
-        "days_on_market": 1
+        "days_on_market": 2
+      },
+      {
+        "title": "C++ Software Engineer",
+        "company": "Certain Advantage",
+        "salary_min": 135200.0,
+        "salary_max": 135200.0,
+        "days_on_market": 2
+      },
+      {
+        "title": "Developer",
+        "company": "Computershare",
+        "salary_min": 39509.57,
+        "salary_max": 39509.57,
+        "days_on_market": 2
+      },
+      {
+        "title": "Python Developer",
+        "company": "ARM",
+        "salary_min": 45000.0,
+        "salary_max": 80000.0,
+        "days_on_market": 2
+      },
+      {
+        "title": "Senior Software Engineer",
+        "company": "Rise Technical Recruitment",
+        "salary_min": 50000.0,
+        "salary_max": 60000.0,
+        "days_on_market": 2
+      },
+      {
+        "title": "Senior Software Engineer",
+        "company": "Frontier Resourcing Ltd",
+        "salary_min": 43000.0,
+        "salary_max": 72000.0,
+        "days_on_market": 2
+      },
+      {
+        "title": "Senior Java and Angular Developer",
+        "company": "Queen Square Recruitment Ltd",
+        "salary_min": 20800.0,
+        "salary_max": 31200.0,
+        "days_on_market": 2
       },
       {
         "title": "Staff Software Engineer",
         "company": "Jacobs",
         "salary_min": 47133.01,
         "salary_max": 47133.01,
-        "days_on_market": 2
+        "days_on_market": 3
       },
       {
         "title": "C++ Software Engineer",
         "company": "Carbon60 - Eng&Tech",
         "salary_min": 135200.0,
         "salary_max": 145600.0,
-        "days_on_market": 2
+        "days_on_market": 3
       },
       {
         "title": "Principal / Associate Director - Hydraulic Modelling Software Engineer",
         "company": "Jacobs",
         "salary_min": 62403.64,
         "salary_max": 62403.64,
-        "days_on_market": 2
+        "days_on_market": 3
       },
       {
         "title": "Embedded Software Engineer",
         "company": "Platform Recruitment",
         "salary_min": 55000.0,
         "salary_max": 55000.0,
-        "days_on_market": 3
+        "days_on_market": 4
       },
       {
         "title": "C++ Software Engineer",
         "company": "Carbon 60",
         "salary_min": 135200.0,
         "salary_max": 145600.0,
-        "days_on_market": 3
+        "days_on_market": 4
       },
       {
         "title": "Software Engineer",
         "company": "Copello",
         "salary_min": 143000.0,
         "salary_max": 169000.0,
-        "days_on_market": 3
-      },
-      {
-        "title": ".NET Developer",
-        "company": "Noir",
-        "salary_min": 65000.0,
-        "salary_max": 85000.0,
         "days_on_market": 4
       },
       {
@@ -235,132 +228,132 @@
         "company": "Noir",
         "salary_min": 65000.0,
         "salary_max": 85000.0,
-        "days_on_market": 4
+        "days_on_market": 5
       },
       {
         "title": "Embedded Software Engineer",
         "company": "ZENOVO LTD",
         "salary_min": 54999.0,
         "salary_max": 54999.0,
-        "days_on_market": 4
+        "days_on_market": 5
+      },
+      {
+        "title": ".NET Developer",
+        "company": "Noir",
+        "salary_min": 65000.0,
+        "salary_max": 85000.0,
+        "days_on_market": 5
       },
       {
         "title": "Android Developer",
         "company": "Mpower Plus Global Ltd",
         "salary_min": 114542.45,
         "salary_max": 114542.45,
-        "days_on_market": 4
+        "days_on_market": 5
       },
       {
         "title": "Lead Software Engineer",
         "company": "Nextech Group Limited",
         "salary_min": 60000.0,
         "salary_max": 60000.0,
-        "days_on_market": 7
+        "days_on_market": 8
       },
       {
         "title": "Software Engineer",
         "company": "MBDA Italy",
         "salary_min": 50270.24,
         "salary_max": 50270.24,
-        "days_on_market": 8
+        "days_on_market": 9
       },
       {
         "title": "Embedded Software Engineer",
         "company": "Certain Advantage",
         "salary_min": 145600.0,
         "salary_max": 145600.0,
-        "days_on_market": 8
+        "days_on_market": 9
       },
       {
         "title": "Embedded Software Engineer",
         "company": "Line Up Aviation",
         "salary_min": 145600.0,
         "salary_max": 145600.0,
-        "days_on_market": 9
-      },
-      {
-        "title": "Embedded Software Engineer",
-        "company": "Tatton Recruitment",
-        "salary_min": 145600.0,
-        "salary_max": 145600.0,
-        "days_on_market": 9
+        "days_on_market": 10
       },
       {
         "title": "Software Engineer",
         "company": "The Boeing Company",
         "salary_min": 38583.4,
         "salary_max": 38583.4,
-        "days_on_market": 9
+        "days_on_market": 10
       },
       {
         "title": "Algorithm Developer",
         "company": "Gattaca PBS",
         "salary_min": 72249.84,
         "salary_max": 72249.84,
-        "days_on_market": 9
+        "days_on_market": 10
       },
       {
         "title": "Algorithm Developer",
         "company": "Matchtech",
         "salary_min": 68832.15,
         "salary_max": 68832.15,
-        "days_on_market": 9
+        "days_on_market": 10
       },
       {
         "title": "Lead Software Engineer",
         "company": "Telespazio",
         "salary_min": 44913.68,
         "salary_max": 44913.68,
-        "days_on_market": 9
+        "days_on_market": 10
       },
       {
         "title": "UAS Software Engineer",
         "company": "Tekever",
         "salary_min": 38867.92,
         "salary_max": 38867.92,
-        "days_on_market": 9
-      },
-      {
-        "title": "Algorithm Developer",
-        "company": "MBDA",
-        "salary_min": 36175.92,
-        "salary_max": 36175.92,
-        "days_on_market": 9
+        "days_on_market": 10
       },
       {
         "title": "ServiceNow Developer",
         "company": "Capgemini",
         "salary_min": 49874.43,
         "salary_max": 49874.43,
-        "days_on_market": 9
+        "days_on_market": 10
+      },
+      {
+        "title": "Algorithm Developer",
+        "company": "MBDA",
+        "salary_min": 36175.92,
+        "salary_max": 36175.92,
+        "days_on_market": 10
+      },
+      {
+        "title": "Embedded Software Engineer",
+        "company": "Tatton Recruitment",
+        "salary_min": 145600.0,
+        "salary_max": 145600.0,
+        "days_on_market": 10
       },
       {
         "title": "Python Developer",
         "company": "Advanced Resource Managers Limited",
         "salary_min": 76608.39,
         "salary_max": 76608.39,
-        "days_on_market": 11
+        "days_on_market": 12
       },
       {
         "title": "HubSpot Developer",
         "company": "Proactive Appointments",
         "salary_min": 53189.62,
         "salary_max": 53189.62,
-        "days_on_market": 14
+        "days_on_market": 15
       },
       {
         "title": "Software Engineer - C++",
         "company": "Thales",
         "salary_min": 61407.7,
         "salary_max": 61407.7,
-        "days_on_market": 15
-      },
-      {
-        "title": "Senior Software Engineer",
-        "company": "Searchability  Ltd",
-        "salary_min": 50000.0,
-        "salary_max": 65000.0,
         "days_on_market": 16
       },
       {
@@ -368,45 +361,45 @@
         "company": "Southern Lights",
         "salary_min": 45000.0,
         "salary_max": 50000.0,
-        "days_on_market": 16
+        "days_on_market": 17
       },
       {
-        "title": "Agentic AI Software Engineer",
-        "company": "Sanderson",
-        "salary_min": 55000.0,
+        "title": "Senior Software Engineer",
+        "company": "Searchability  Ltd",
+        "salary_min": 50000.0,
         "salary_max": 65000.0,
         "days_on_market": 17
       },
       {
-        "title": "Pega Lead Developer",
-        "company": "Randstad Digital",
-        "salary_min": 104000.0,
-        "salary_max": 117000.0,
-        "days_on_market": 17
+        "title": "Python Developer - SC Cleared",
+        "company": "CBSbutler Holdings Limited",
+        "salary_min": 145600.0,
+        "salary_max": 166400.0,
+        "days_on_market": 18
       },
       {
         "title": "Software Engineer",
         "company": "Ecosurety",
         "salary_min": 55000.0,
         "salary_max": 55000.0,
-        "days_on_market": 17
+        "days_on_market": 18
       },
       {
         "title": "Pega Lead Developer",
         "company": "Randstad Digital",
         "salary_min": 104000.0,
         "salary_max": 117000.0,
-        "days_on_market": 17
+        "days_on_market": 18
       },
       {
         "title": "Pega Lead Developer",
-        "company": "Randstad Technologies",
+        "company": "Randstad Digital",
         "salary_min": 104000.0,
         "salary_max": 117000.0,
         "days_on_market": 18
       },
       {
-        "title": "Mid Level Software Engineer",
+        "title": "Agentic AI Software Engineer",
         "company": "Sanderson",
         "salary_min": 55000.0,
         "salary_max": 65000.0,
@@ -417,132 +410,132 @@
         "company": "Randstad Technologies",
         "salary_min": 104000.0,
         "salary_max": 117000.0,
-        "days_on_market": 18
+        "days_on_market": 19
+      },
+      {
+        "title": "Pega Lead Developer",
+        "company": "Randstad Technologies",
+        "salary_min": 104000.0,
+        "salary_max": 117000.0,
+        "days_on_market": 19
+      },
+      {
+        "title": "Mid Level Software Engineer",
+        "company": "Sanderson",
+        "salary_min": 55000.0,
+        "salary_max": 65000.0,
+        "days_on_market": 19
       },
       {
         "title": "Lead Developer",
         "company": "Computershare",
         "salary_min": 49871.29,
         "salary_max": 49871.29,
-        "days_on_market": 19
-      },
-      {
-        "title": "Embedded Software Engineer",
-        "company": "ZENOVO LTD",
-        "salary_min": 50000.0,
-        "salary_max": 50000.0,
-        "days_on_market": 21
-      },
-      {
-        "title": "Software Engineering Manager",
-        "company": "Sanderson Recruitment",
-        "salary_min": 108412.59,
-        "salary_max": 108412.59,
-        "days_on_market": 21
+        "days_on_market": 20
       },
       {
         "title": "Software Engineer",
         "company": "MBDA",
         "salary_min": 65000.0,
         "salary_max": 65000.0,
-        "days_on_market": 21
+        "days_on_market": 22
       },
       {
         "title": "Head of Software",
         "company": "Hackajob Ltd",
         "salary_min": 76221.5,
         "salary_max": 76221.5,
-        "days_on_market": 21
+        "days_on_market": 22
+      },
+      {
+        "title": "Software Engineering Manager",
+        "company": "Sanderson Recruitment",
+        "salary_min": 108412.59,
+        "salary_max": 108412.59,
+        "days_on_market": 22
+      },
+      {
+        "title": "Embedded Software Engineer",
+        "company": "ZENOVO LTD",
+        "salary_min": 50000.0,
+        "salary_max": 50000.0,
+        "days_on_market": 22
       },
       {
         "title": "Senior Python Developer",
         "company": "Synergize Consulting Limited",
         "salary_min": 0.0,
         "salary_max": 166400.0,
-        "days_on_market": 22
+        "days_on_market": 23
       },
       {
         "title": "Applications Development Engineer - Python Developer",
         "company": "Matchtech",
         "salary_min": 171600.0,
         "salary_max": 171600.0,
-        "days_on_market": 23
-      },
-      {
-        "title": "Software Engineer- C",
-        "company": "Copello",
-        "salary_min": 70000.0,
-        "salary_max": 90000.0,
-        "days_on_market": 28
+        "days_on_market": 24
       },
       {
         "title": "Senior Software Engineer (Embedded)",
         "company": "Oxford Instruments Plc",
         "salary_min": 45378.54,
         "salary_max": 45378.54,
-        "days_on_market": 32
+        "days_on_market": 33
       },
       {
         "title": "Software Engineer",
         "company": "The Boeing Company",
         "salary_min": 45738.33,
         "salary_max": 45738.33,
-        "days_on_market": 40
+        "days_on_market": 41
       },
       {
         "title": "Principal Software Engineer",
         "company": "Hackajob Ltd",
         "salary_min": 56565.97,
         "salary_max": 56565.97,
-        "days_on_market": 44
+        "days_on_market": 45
       },
       {
         "title": "Software Architect",
         "company": "Morson Edge",
         "salary_min": 0.0,
         "salary_max": 191360.0,
-        "days_on_market": 45
+        "days_on_market": 46
       },
       {
         "title": "Early Access Talent Community - Software & Data Exploitation",
         "company": "MASS",
         "salary_min": 44496.0,
         "salary_max": 44496.0,
-        "days_on_market": 46
+        "days_on_market": 47
       },
       {
         "title": "Senior Software Engineer",
         "company": "Sanderson Recruitment",
         "salary_min": 65000.0,
         "salary_max": 65000.0,
-        "days_on_market": 51
+        "days_on_market": 52
       },
       {
         "title": "Graduate Software Architect",
         "company": "CACI",
         "salary_min": 28538.53,
         "salary_max": 28538.53,
-        "days_on_market": 51
+        "days_on_market": 52
       },
       {
         "title": "Developer L3",
         "company": "Wipro Ltd",
         "salary_min": 38898.81,
         "salary_max": 38898.81,
-        "days_on_market": 53
+        "days_on_market": 54
       },
       {
         "title": "Software Engineer C",
         "company": "Copello",
         "salary_min": 53000.0,
         "salary_max": 60000.0,
-        "days_on_market": 56
-      },
-      {
-        "title": "Software Engineer",
-        "company": "Leidos",
-        "salary_min": 41737.14,
-        "salary_max": 41737.14,
         "days_on_market": 57
       },
       {
@@ -550,105 +543,112 @@
         "company": "Leidos",
         "salary_min": 56767.88,
         "salary_max": 56767.88,
-        "days_on_market": 57
+        "days_on_market": 58
+      },
+      {
+        "title": "Software Engineer",
+        "company": "Leidos",
+        "salary_min": 41737.14,
+        "salary_max": 41737.14,
+        "days_on_market": 58
       },
       {
         "title": "UAS Software Engineer",
         "company": "Tekever",
         "salary_min": 67860.27,
         "salary_max": 67860.27,
-        "days_on_market": 64
-      },
-      {
-        "title": "Lead Developer",
-        "company": "Scott Logic",
-        "salary_min": 55447.51,
-        "salary_max": 55447.51,
-        "days_on_market": 78
+        "days_on_market": 65
       },
       {
         "title": "Senior Developer",
         "company": "Scott Logic",
         "salary_min": 53775.56,
         "salary_max": 53775.56,
-        "days_on_market": 78
+        "days_on_market": 79
+      },
+      {
+        "title": "Lead Developer",
+        "company": "Scott Logic",
+        "salary_min": 55447.51,
+        "salary_max": 55447.51,
+        "days_on_market": 79
       },
       {
         "title": "Product Cybersecurity Engineer",
         "company": "SRT Marine Systems plc",
         "salary_min": 58824.69,
         "salary_max": 58824.69,
-        "days_on_market": 105
+        "days_on_market": 106
       },
       {
         "title": "Software Engineer",
         "company": "Platform Recruitment",
         "salary_min": 50000.0,
         "salary_max": 50000.0,
-        "days_on_market": 114
+        "days_on_market": 115
       },
       {
         "title": "Software Development Manager",
         "company": "PlayStation",
         "salary_min": 55111.43,
         "salary_max": 55111.43,
-        "days_on_market": 121
+        "days_on_market": 122
       },
       {
         "title": "Software Engineer",
         "company": "Rolls-Royce",
         "salary_min": 51173.28,
         "salary_max": 51173.28,
-        "days_on_market": 125
+        "days_on_market": 126
       },
       {
         "title": "Senior Software Engineer",
         "company": "Graphcore",
         "salary_min": 67551.62,
         "salary_max": 67551.62,
-        "days_on_market": 129
+        "days_on_market": 130
       },
       {
         "title": "Software Engineer",
         "company": "VM2R Services",
         "salary_min": 25000.0,
         "salary_max": 35000.0,
-        "days_on_market": 190
+        "days_on_market": 191
       },
       {
         "title": "Software Infrastructure Engineer",
         "company": "Graphcore",
         "salary_min": 64727.22,
         "salary_max": 64727.22,
-        "days_on_market": 198
+        "days_on_market": 199
       },
       {
         "title": "Lead Developer",
         "company": "Scott Logic",
         "salary_min": 59197.41,
         "salary_max": 59197.41,
-        "days_on_market": 225
+        "days_on_market": 226
       },
       {
         "title": "Senior Software Engineer",
         "company": "CACI",
         "salary_min": 36965.74,
         "salary_max": 36965.74,
-        "days_on_market": 295
+        "days_on_market": 296
       },
       {
         "title": "Principal Software Architect",
         "company": "Graphcore",
         "salary_min": 69114.54,
         "salary_max": 69114.54,
-        "days_on_market": 304
+        "days_on_market": 305
       }
     ]
   },
   {
     "category": "Design",
     "vacancies": 5,
-    "friction": 30.8,
+    "friction": 31.8,
     "target": 45,
     "jobs": [
       {
@@ -656,154 +656,154 @@
         "company": "SRT Marine Systems plc",
         "salary_min": 40412.54,
         "salary_max": 40412.54,
-        "days_on_market": 7
+        "days_on_market": 8
       },
       {
         "title": "UX/UI Designer",
         "company": "Lloyds Banking Group",
         "salary_min": 34691.91,
         "salary_max": 34691.91,
-        "days_on_market": 9
+        "days_on_market": 10
       },
       {
         "title": "Creative Lead (Shopify Plus & Digital Experience)",
         "company": "Visualsoft",
         "salary_min": 53798.48,
         "salary_max": 53798.48,
-        "days_on_market": 43
+        "days_on_market": 44
       },
       {
         "title": "UX Designer",
         "company": "Hackajob Ltd",
         "salary_min": 60000.0,
         "salary_max": 60000.0,
-        "days_on_market": 45
+        "days_on_market": 46
       },
       {
         "title": "Graphic Designer",
         "company": "Morson Edge",
         "salary_min": 35000.0,
         "salary_max": 35000.0,
-        "days_on_market": 50
+        "days_on_market": 51
       }
     ]
   },
   {
     "category": "Engineering",
     "vacancies": 119,
-    "friction": 44.5,
+    "friction": 38.9,
     "target": 80,
     "jobs": [
       {
-        "title": "Senior Civil Engineer \u2013 Renewables & Transmission & Distribution",
-        "company": "AECOM",
-        "salary_min": 45594.18,
-        "salary_max": 45594.18,
+        "title": "Electronic Systems and Sensors Engineer - SC cleared",
+        "company": "Evodia Limited",
+        "salary_min": 156000.0,
+        "salary_max": 156000.0,
         "days_on_market": 0
       },
       {
-        "title": "Associate Director - Civil Engineer - Renewables",
-        "company": "AECOM",
-        "salary_min": 47639.14,
-        "salary_max": 47639.14,
+        "title": "Mechanical Engineer - SC cleared",
+        "company": "Evodia Limited",
+        "salary_min": 114400.0,
+        "salary_max": 114400.0,
+        "days_on_market": 0
+      },
+      {
+        "title": "Mechanical Project Engineer",
+        "company": "Morson Edge Energy, Infrastructure & Build",
+        "salary_min": 78000.0,
+        "salary_max": 78000.0,
+        "days_on_market": 0
+      },
+      {
+        "title": "Mechanical Engineer Surveyor - Lifting Equipment / Cranes",
+        "company": "Anderson Wright Consulting",
+        "salary_min": 42000.0,
+        "salary_max": 45000.0,
+        "days_on_market": 0
+      },
+      {
+        "title": "Mechanical Engineer Surveyor - Lifting Equipment /",
+        "company": "Anderson Wright Consulting Ltd",
+        "salary_min": 42000.0,
+        "salary_max": 45000.0,
+        "days_on_market": 0
+      },
+      {
+        "title": "Civil Engineer",
+        "company": "RGB Recruitment",
+        "salary_min": 40000.0,
+        "salary_max": 50000.0,
+        "days_on_market": 0
+      },
+      {
+        "title": "Civil Engineer",
+        "company": "Penguin Recruitment Ltd",
+        "salary_min": 35000.0,
+        "salary_max": 42000.0,
+        "days_on_market": 0
+      },
+      {
+        "title": "Civil Engineer",
+        "company": "Penguin Recruitment Ltd",
+        "salary_min": 35000.0,
+        "salary_max": 45000.0,
         "days_on_market": 0
       },
       {
         "title": "Senior Mechanical Design Engineer (Building Services)",
-        "company": "Hays",
-        "salary_min": 63000.0,
-        "salary_max": 63000.0,
-        "days_on_market": 0
-      },
-      {
-        "title": "Senior Mechanical Design Engineer (Building Services)",
-        "company": "Hays",
+        "company": "HAYS",
         "salary_min": 65000.0,
         "salary_max": 65000.0,
-        "days_on_market": 0
-      },
-      {
-        "title": "Mechanical Design Engineer",
-        "company": "Smurfit Westrock",
-        "salary_min": 48913.73,
-        "salary_max": 48913.73,
-        "days_on_market": 0
+        "days_on_market": 1
       },
       {
         "title": "Senior Civil Engineer",
         "company": "Penguin Recruitment Ltd",
         "salary_min": 50000.0,
         "salary_max": 60000.0,
-        "days_on_market": 0
+        "days_on_market": 1
       },
       {
         "title": "civil litigation solicitor",
         "company": "Yolk Recruitment",
         "salary_min": 60000.0,
         "salary_max": 60000.0,
-        "days_on_market": 0
-      },
-      {
-        "title": "Senior Civil Structural Engineer",
-        "company": "Hays",
-        "salary_min": 65000.0,
-        "salary_max": 65000.0,
-        "days_on_market": 0
+        "days_on_market": 1
       },
       {
         "title": "Principal Civil Engineer",
         "company": "Conrad Consulting Ltd.",
         "salary_min": 65000.0,
         "salary_max": 68000.0,
-        "days_on_market": 0
-      },
-      {
-        "title": "Mechanical Engineer (Hydraulics / Pneumatics)",
-        "company": "Ernest Gordon Recruitment Limited",
-        "salary_min": 40000.0,
-        "salary_max": 50000.0,
         "days_on_market": 1
       },
       {
-        "title": "Senior Mechanical Design Engineer",
-        "company": "YT Technologies",
-        "salary_min": 57000.0,
-        "salary_max": 57000.0,
+        "title": "Senior Civil Structural Engineer",
+        "company": "HAYS",
+        "salary_min": 65000.0,
+        "salary_max": 65000.0,
         "days_on_market": 1
       },
       {
-        "title": "Structural Engineer",
-        "company": "ALDWYCH CONSULTING LTD",
-        "salary_min": 60000.0,
-        "salary_max": 60000.0,
+        "title": "Senior Mechanical Design Engineer (Building Services)",
+        "company": "Hays",
+        "salary_min": 63000.0,
+        "salary_max": 63000.0,
         "days_on_market": 1
       },
       {
-        "title": "Mechanical Design Engineer",
-        "company": "Smurfit Westrock",
-        "salary_min": 52073.76,
-        "salary_max": 52073.76,
-        "days_on_market": 1
-      },
-      {
-        "title": "Mechanical Engineer (Hydraulics / Pneumatics)",
-        "company": "Ernest Gordon Recruitment Limited",
-        "salary_min": 40000.0,
-        "salary_max": 50000.0,
-        "days_on_market": 1
-      },
-      {
-        "title": "Graduate Structural Engineer - Bristol (2027 start)",
+        "title": "Senior Civil Engineer \u2013 Renewables & Transmission & Distribution",
         "company": "AECOM",
-        "salary_min": 41103.87,
-        "salary_max": 41103.87,
+        "salary_min": 45594.18,
+        "salary_max": 45594.18,
         "days_on_market": 1
       },
       {
-        "title": "Mechanical Engineer (Hydraulics / Pneumatics)",
-        "company": "Ernest Gordon Recruitment",
-        "salary_min": 50000.0,
-        "salary_max": 50000.0,
+        "title": "Associate Director - Civil Engineer - Renewables",
+        "company": "AECOM",
+        "salary_min": 47639.14,
+        "salary_max": 47639.14,
         "days_on_market": 1
       },
       {
@@ -811,118 +811,132 @@
         "company": "Carrington West",
         "salary_min": 44000.0,
         "salary_max": 53000.0,
-        "days_on_market": 1
+        "days_on_market": 2
+      },
+      {
+        "title": "Mechanical Engineer (Hydraulics / Pneumatics)",
+        "company": "Ernest Gordon Recruitment",
+        "salary_min": 50000.0,
+        "salary_max": 50000.0,
+        "days_on_market": 2
+      },
+      {
+        "title": "Senior Mechanical Design Engineer",
+        "company": "YT Technologies",
+        "salary_min": 57000.0,
+        "salary_max": 57000.0,
+        "days_on_market": 2
+      },
+      {
+        "title": "Mechanical Design Engineer",
+        "company": "Smurfit Westrock",
+        "salary_min": 52073.76,
+        "salary_max": 52073.76,
+        "days_on_market": 2
+      },
+      {
+        "title": "Mechanical Engineer (Hydraulics / Pneumatics)",
+        "company": "Ernest Gordon Recruitment Limited",
+        "salary_min": 40000.0,
+        "salary_max": 50000.0,
+        "days_on_market": 2
+      },
+      {
+        "title": "Mechanical Engineer (Hydraulics / Pneumatics)",
+        "company": "Ernest Gordon Recruitment Limited",
+        "salary_min": 40000.0,
+        "salary_max": 50000.0,
+        "days_on_market": 2
+      },
+      {
+        "title": "Graduate Structural Engineer - Bristol (2027 start)",
+        "company": "AECOM",
+        "salary_min": 41103.87,
+        "salary_max": 41103.87,
+        "days_on_market": 2
+      },
+      {
+        "title": "Structural Engineer",
+        "company": "ALDWYCH CONSULTING LTD",
+        "salary_min": 60000.0,
+        "salary_max": 60000.0,
+        "days_on_market": 2
       },
       {
         "title": "Principal Civil Engineer",
         "company": "RGB Recruitment",
         "salary_min": 43000.0,
         "salary_max": 63000.0,
-        "days_on_market": 2
+        "days_on_market": 3
       },
       {
         "title": "Graduate Structural Engineer - Bristol (2027 start)",
         "company": "AECOM",
         "salary_min": 48377.49,
         "salary_max": 48377.49,
-        "days_on_market": 2
+        "days_on_market": 3
       },
       {
         "title": "Graduate Mechanical Engineer (Building Services)",
         "company": "Amentum",
         "salary_min": 19880.38,
         "salary_max": 19880.38,
-        "days_on_market": 3
-      },
-      {
-        "title": "Civil Engineer",
-        "company": "Penguin Recruitment",
-        "salary_min": 35000.0,
-        "salary_max": 45000.0,
-        "days_on_market": 3
+        "days_on_market": 4
       },
       {
         "title": "Principal Civil Engineer",
         "company": "HAYS",
         "salary_min": 60353.12,
         "salary_max": 60353.12,
-        "days_on_market": 3
-      },
-      {
-        "title": "Principal Civil Engineer",
-        "company": "Hays Engineering",
-        "salary_min": 58580.61,
-        "salary_max": 58580.61,
-        "days_on_market": 3
-      },
-      {
-        "title": "Civil Engineer",
-        "company": "RGB Recruitment",
-        "salary_min": 40000.0,
-        "salary_max": 50000.0,
-        "days_on_market": 3
-      },
-      {
-        "title": "Civil Engineer",
-        "company": "Penguin Recruitment Ltd",
-        "salary_min": 35000.0,
-        "salary_max": 45000.0,
-        "days_on_market": 3
+        "days_on_market": 4
       },
       {
         "title": "Graduate Mechanical Engineer",
         "company": "Amentum",
         "salary_min": 18102.48,
         "salary_max": 18102.48,
-        "days_on_market": 3
+        "days_on_market": 4
       },
       {
-        "title": "Civil Engineer",
-        "company": "Penguin Recruitment Ltd",
-        "salary_min": 35000.0,
-        "salary_max": 42000.0,
-        "days_on_market": 3
-      },
-      {
-        "title": "Senior Civil Engineer",
-        "company": "ALTEN",
-        "salary_min": 51780.69,
-        "salary_max": 51780.69,
-        "days_on_market": 3
-      },
-      {
-        "title": "Graduate Mechanical Engineer",
-        "company": "Amentum",
-        "salary_min": 18141.56,
-        "salary_max": 18141.56,
-        "days_on_market": 3
+        "title": "Principal Civil Engineer",
+        "company": "Hays Engineering",
+        "salary_min": 58580.61,
+        "salary_max": 58580.61,
+        "days_on_market": 4
       },
       {
         "title": "Graduate Mechanical Engineer (Building Services)",
         "company": "Amentum",
         "salary_min": 19840.21,
         "salary_max": 19840.21,
-        "days_on_market": 3
+        "days_on_market": 4
+      },
+      {
+        "title": "Graduate Mechanical Engineer",
+        "company": "Amentum",
+        "salary_min": 18141.56,
+        "salary_max": 18141.56,
+        "days_on_market": 4
+      },
+      {
+        "title": "Senior Civil Engineer",
+        "company": "ALTEN",
+        "salary_min": 51780.69,
+        "salary_max": 51780.69,
+        "days_on_market": 4
       },
       {
         "title": "Civil Engineer",
         "company": "ALTEN",
         "salary_min": 42167.4,
         "salary_max": 42167.4,
-        "days_on_market": 3
-      },
-      {
-        "title": "Civil Engineer or Senior Civil Engineer",
-        "company": "Carrington West",
-        "salary_min": 45867.36,
-        "salary_max": 45867.36,
         "days_on_market": 4
       },
       {
-        "title": "Mechanical Design Engineer",
-        "company": "Manpower UK",
-        "salary_min": 55.0,
-        "salary_max": 55.0,
+        "title": "Civil Engineer",
+        "company": "Penguin Recruitment",
+        "salary_min": 35000.0,
+        "salary_max": 45000.0,
         "days_on_market": 4
       },
       {
@@ -930,34 +944,34 @@
         "company": "Amentum",
         "salary_min": 40293.7,
         "salary_max": 40293.7,
-        "days_on_market": 4
+        "days_on_market": 5
+      },
+      {
+        "title": "Civil Engineer or Senior Civil Engineer",
+        "company": "Carrington West",
+        "salary_min": 45867.36,
+        "salary_max": 45867.36,
+        "days_on_market": 5
+      },
+      {
+        "title": "Mechanical Design Engineer",
+        "company": "Manpower UK",
+        "salary_min": 55.0,
+        "salary_max": 55.0,
+        "days_on_market": 5
       },
       {
         "title": "Senior Civil Engineer",
         "company": "Conrad Consulting Ltd",
         "salary_min": 50000.0,
         "salary_max": 55000.0,
-        "days_on_market": 6
+        "days_on_market": 7
       },
       {
         "title": "Mechanical Engineer",
         "company": "L3Harris",
         "salary_min": 41226.04,
         "salary_max": 41226.04,
-        "days_on_market": 6
-      },
-      {
-        "title": "Multi Skilled Fabric/Mechanical Engineer",
-        "company": "Randstad Construction and Property",
-        "salary_min": 36000.0,
-        "salary_max": 38000.0,
-        "days_on_market": 7
-      },
-      {
-        "title": "Senior Principal Mechanical Engineer - Water Sector",
-        "company": "Egis Group",
-        "salary_min": 61271.11,
-        "salary_max": 61271.11,
         "days_on_market": 7
       },
       {
@@ -965,20 +979,27 @@
         "company": "Elix Sourcing Solutions",
         "salary_min": 55000.0,
         "salary_max": 65000.0,
-        "days_on_market": 7
+        "days_on_market": 8
+      },
+      {
+        "title": "Senior Principal Mechanical Engineer - Water Sector",
+        "company": "Egis Group",
+        "salary_min": 61271.11,
+        "salary_max": 61271.11,
+        "days_on_market": 8
+      },
+      {
+        "title": "Multi Skilled Fabric/Mechanical Engineer",
+        "company": "Randstad Construction and Property",
+        "salary_min": 36000.0,
+        "salary_max": 38000.0,
+        "days_on_market": 8
       },
       {
         "title": "Senior Civil Engineer",
         "company": "Elix Sourcing Solutions",
         "salary_min": 55000.0,
         "salary_max": 60000.0,
-        "days_on_market": 7
-      },
-      {
-        "title": "Principal Mechanical Engineer - HVAC",
-        "company": "Egis Group",
-        "salary_min": 57536.05,
-        "salary_max": 57536.05,
         "days_on_market": 8
       },
       {
@@ -986,27 +1007,20 @@
         "company": "ALDWYCH CONSULTING LTD",
         "salary_min": 42000.0,
         "salary_max": 42000.0,
-        "days_on_market": 8
+        "days_on_market": 9
+      },
+      {
+        "title": "Principal Mechanical Engineer - HVAC",
+        "company": "Egis Group",
+        "salary_min": 57536.05,
+        "salary_max": 57536.05,
+        "days_on_market": 9
       },
       {
         "title": "Senior Civil Engineer",
         "company": "Penguin Recruitment",
         "salary_min": 50000.0,
         "salary_max": 60000.0,
-        "days_on_market": 8
-      },
-      {
-        "title": "Senior Mechanical Engineer",
-        "company": "Adeptus Talent Limited",
-        "salary_min": 50000.0,
-        "salary_max": 65000.0,
-        "days_on_market": 9
-      },
-      {
-        "title": "Graduate Civil Engineer",
-        "company": "Penguin Recruitment Ltd",
-        "salary_min": 27000.0,
-        "salary_max": 32000.0,
         "days_on_market": 9
       },
       {
@@ -1014,97 +1028,104 @@
         "company": "Calibre Search",
         "salary_min": 40000.0,
         "salary_max": 55000.0,
-        "days_on_market": 9
+        "days_on_market": 10
+      },
+      {
+        "title": "Graduate Civil Engineer",
+        "company": "Penguin Recruitment Ltd",
+        "salary_min": 27000.0,
+        "salary_max": 32000.0,
+        "days_on_market": 10
+      },
+      {
+        "title": "Senior Mechanical Engineer",
+        "company": "Adeptus Talent Limited",
+        "salary_min": 50000.0,
+        "salary_max": 65000.0,
+        "days_on_market": 10
       },
       {
         "title": "Civil Engineering Technician",
         "company": "Aldwych Consulting",
         "salary_min": 35000.0,
         "salary_max": 42000.0,
-        "days_on_market": 9
+        "days_on_market": 10
       },
       {
         "title": "Civil Engineer",
         "company": "Conrad Consulting Ltd",
         "salary_min": 40000.0,
         "salary_max": 45000.0,
-        "days_on_market": 10
+        "days_on_market": 11
       },
       {
         "title": "Mechanical Calculations Engineer",
         "company": "Amentum",
         "salary_min": 34914.65,
         "salary_max": 34914.65,
-        "days_on_market": 10
+        "days_on_market": 11
       },
       {
         "title": "Senior Civil Engineer",
         "company": "Conrad Consulting Ltd",
         "salary_min": 50000.0,
         "salary_max": 55000.0,
-        "days_on_market": 11
-      },
-      {
-        "title": "Junior Civil Engineer",
-        "company": "Penguin Recruitment",
-        "salary_min": 28000.0,
-        "salary_max": 32000.0,
-        "days_on_market": 11
-      },
-      {
-        "title": "Senior Structural Engineer",
-        "company": "Conrad Consulting Ltd",
-        "salary_min": 50000.0,
-        "salary_max": 55000.0,
-        "days_on_market": 11
+        "days_on_market": 12
       },
       {
         "title": "Mechanical Project Engineer",
         "company": "Core Group",
         "salary_min": 55000.0,
         "salary_max": 65000.0,
-        "days_on_market": 11
+        "days_on_market": 12
+      },
+      {
+        "title": "Senior Structural Engineer",
+        "company": "Conrad Consulting Ltd",
+        "salary_min": 50000.0,
+        "salary_max": 55000.0,
+        "days_on_market": 12
+      },
+      {
+        "title": "Junior Civil Engineer",
+        "company": "Penguin Recruitment",
+        "salary_min": 28000.0,
+        "salary_max": 32000.0,
+        "days_on_market": 12
       },
       {
         "title": "Summer Internship - Building Services - Mechanical Engineer - Bristol",
         "company": "Arup",
         "salary_min": 26494.98,
         "salary_max": 26494.98,
-        "days_on_market": 12
+        "days_on_market": 13
       },
       {
         "title": "Graduate - Building Services - Mechanical Engineer - Bristol",
         "company": "Arup",
         "salary_min": 27656.72,
         "salary_max": 27656.72,
-        "days_on_market": 12
+        "days_on_market": 13
       },
       {
         "title": "Mechanical Engineer - SC cleared",
         "company": "Evodia Limited",
         "salary_min": 156000.0,
         "salary_max": 156000.0,
-        "days_on_market": 14
+        "days_on_market": 15
       },
       {
         "title": "Civil Engineer",
         "company": "Build Maintain Recruit Limited",
         "salary_min": 35000.0,
         "salary_max": 45000.0,
-        "days_on_market": 15
+        "days_on_market": 16
       },
       {
         "title": "Civil Engineer",
         "company": "Conrad Consulting Ltd",
         "salary_min": 40000.0,
         "salary_max": 45000.0,
-        "days_on_market": 15
-      },
-      {
-        "title": "Mechanical Design Engineer",
-        "company": "Hunter Selection",
-        "salary_min": 38000.0,
-        "salary_max": 40000.0,
         "days_on_market": 16
       },
       {
@@ -1112,41 +1133,41 @@
         "company": "The Hire Place LLP",
         "salary_min": 42000.0,
         "salary_max": 47000.0,
-        "days_on_market": 16
+        "days_on_market": 17
+      },
+      {
+        "title": "Mechanical Design Engineer",
+        "company": "Hunter Selection",
+        "salary_min": 38000.0,
+        "salary_max": 40000.0,
+        "days_on_market": 17
       },
       {
         "title": "Civil Engineer",
         "company": "NRL Recruitment",
         "salary_min": 60000.0,
         "salary_max": 62000.0,
-        "days_on_market": 16
-      },
-      {
-        "title": "Senior / Principal Civil Design Engineer",
-        "company": "Aldwych Consulting Ltd",
-        "salary_min": 65000.0,
-        "salary_max": 65000.0,
-        "days_on_market": 16
+        "days_on_market": 17
       },
       {
         "title": "Civil Engineer",
         "company": "PWE Recruitment Group",
         "salary_min": 48164.44,
         "salary_max": 48164.44,
-        "days_on_market": 16
+        "days_on_market": 17
+      },
+      {
+        "title": "Senior / Principal Civil Design Engineer",
+        "company": "Aldwych Consulting Ltd",
+        "salary_min": 65000.0,
+        "salary_max": 65000.0,
+        "days_on_market": 17
       },
       {
         "title": "Civil Engineer",
         "company": "Adeptus Talent Limited",
         "salary_min": 40000.0,
         "salary_max": 60000.0,
-        "days_on_market": 17
-      },
-      {
-        "title": "Principle Mechanical Design Engineer",
-        "company": "AMS CWS",
-        "salary_min": 67497.79,
-        "salary_max": 67497.79,
         "days_on_market": 18
       },
       {
@@ -1154,62 +1175,55 @@
         "company": "Henry Gunn",
         "salary_min": 50000.0,
         "salary_max": 75000.0,
-        "days_on_market": 18
+        "days_on_market": 19
       },
       {
-        "title": "Civil Engineering Surveying Lecturer",
-        "company": "City of Bristol College",
-        "salary_min": 17570.0,
-        "salary_max": 21962.0,
-        "days_on_market": 20
-      },
-      {
-        "title": "Senior Civil Engineer",
-        "company": "Elix Sourcing Solutions",
-        "salary_min": 55000.0,
-        "salary_max": 60000.0,
-        "days_on_market": 21
+        "title": "Principle Mechanical Design Engineer",
+        "company": "AMS CWS",
+        "salary_min": 67497.79,
+        "salary_max": 67497.79,
+        "days_on_market": 19
       },
       {
         "title": "Principal Civil Engineer",
         "company": "AECOM",
         "salary_min": 46387.72,
         "salary_max": 46387.72,
-        "days_on_market": 21
-      },
-      {
-        "title": "Civil Engineer",
-        "company": "Elix Sourcing Solutions",
-        "salary_min": 55000.0,
-        "salary_max": 65000.0,
-        "days_on_market": 21
-      },
-      {
-        "title": "Graduate Civil Engineer",
-        "company": "Penguin Recruitment",
-        "salary_min": 27000.0,
-        "salary_max": 32000.0,
-        "days_on_market": 21
+        "days_on_market": 22
       },
       {
         "title": "Civil Engineer",
         "company": "RGB Recruitment",
         "salary_min": 38000.0,
         "salary_max": 50000.0,
-        "days_on_market": 21
+        "days_on_market": 22
+      },
+      {
+        "title": "Civil Engineer",
+        "company": "Elix Sourcing Solutions",
+        "salary_min": 55000.0,
+        "salary_max": 65000.0,
+        "days_on_market": 22
       },
       {
         "title": "Senior Civil Engineer",
         "company": "Strata Construction Consulting UK Ltd",
         "salary_min": 79040.0,
         "salary_max": 93600.0,
-        "days_on_market": 21
+        "days_on_market": 22
       },
       {
-        "title": "Associate Civil Engineer",
-        "company": "Bennett and Game Recruitment LTD",
-        "salary_min": 65000.0,
-        "salary_max": 75000.0,
+        "title": "Graduate Civil Engineer",
+        "company": "Penguin Recruitment",
+        "salary_min": 27000.0,
+        "salary_max": 32000.0,
+        "days_on_market": 22
+      },
+      {
+        "title": "Senior Civil Engineer",
+        "company": "Elix Sourcing Solutions",
+        "salary_min": 55000.0,
+        "salary_max": 60000.0,
         "days_on_market": 22
       },
       {
@@ -1217,20 +1231,13 @@
         "company": "Hays Construction and Property",
         "salary_min": 58240.0,
         "salary_max": 72800.0,
-        "days_on_market": 22
-      },
-      {
-        "title": "Principal/Associate Director (Civil) Engineer",
-        "company": "Hardgate Consulting",
-        "salary_min": 50000.0,
-        "salary_max": 70000.0,
         "days_on_market": 23
       },
       {
-        "title": "Civil Engineer",
-        "company": "Involve Recruitment",
-        "salary_min": 45000.0,
-        "salary_max": 60000.0,
+        "title": "Associate Civil Engineer",
+        "company": "Bennett and Game Recruitment LTD",
+        "salary_min": 65000.0,
+        "salary_max": 75000.0,
         "days_on_market": 23
       },
       {
@@ -1238,13 +1245,20 @@
         "company": "Ridge & Partners LLP",
         "salary_min": 48366.83,
         "salary_max": 48366.83,
-        "days_on_market": 23
+        "days_on_market": 24
       },
       {
-        "title": "Principal Civil Engineer",
-        "company": "Ridge & Partners LLP",
-        "salary_min": 43891.84,
-        "salary_max": 43891.84,
+        "title": "Civil Engineer",
+        "company": "Involve Recruitment",
+        "salary_min": 45000.0,
+        "salary_max": 60000.0,
+        "days_on_market": 24
+      },
+      {
+        "title": "Principal/Associate Director (Civil) Engineer",
+        "company": "Hardgate Consulting",
+        "salary_min": 50000.0,
+        "salary_max": 70000.0,
         "days_on_market": 24
       },
       {
@@ -1252,34 +1266,34 @@
         "company": "Pertemps",
         "salary_min": 41986.26,
         "salary_max": 41986.26,
-        "days_on_market": 24
+        "days_on_market": 25
       },
       {
         "title": "Safety-Related Electronics and Embedded Software Engineer",
         "company": "Electus Recruitment",
         "salary_min": 75000.0,
         "salary_max": 75000.0,
-        "days_on_market": 24
+        "days_on_market": 25
+      },
+      {
+        "title": "Principal Civil Engineer",
+        "company": "Ridge & Partners LLP",
+        "salary_min": 43891.84,
+        "salary_max": 43891.84,
+        "days_on_market": 25
       },
       {
         "title": "Bus Mechanical Engineering Trainer",
         "company": "IntSol Recruitment",
         "salary_min": 42000.0,
         "salary_max": 42000.0,
-        "days_on_market": 25
+        "days_on_market": 26
       },
       {
         "title": "Mechanical Design Engineer",
         "company": "FC Engineering Recruitment Ltd",
         "salary_min": 35000.0,
         "salary_max": 55000.0,
-        "days_on_market": 26
-      },
-      {
-        "title": "Compliance Engineer",
-        "company": "SRT Marine Systems PLC",
-        "salary_min": 39830.8,
-        "salary_max": 39830.8,
         "days_on_market": 27
       },
       {
@@ -1287,34 +1301,27 @@
         "company": "Rullion Limited",
         "salary_min": 91000.0,
         "salary_max": 104000.0,
-        "days_on_market": 27
+        "days_on_market": 28
       },
       {
-        "title": "Mechanical Design Engineer",
-        "company": "Manpower UK - RISE",
-        "salary_min": 104000.0,
-        "salary_max": 114400.0,
-        "days_on_market": 27
+        "title": "Compliance Engineer",
+        "company": "SRT Marine Systems PLC",
+        "salary_min": 39830.8,
+        "salary_max": 39830.8,
+        "days_on_market": 28
       },
       {
         "title": "Compliance Engineer",
         "company": "SRT Marine Systems plc",
         "salary_min": 41243.54,
         "salary_max": 41243.54,
-        "days_on_market": 28
+        "days_on_market": 29
       },
       {
         "title": "Compliance Engineer",
         "company": "SRT Marine Systems plc",
         "salary_min": 37967.07,
         "salary_max": 37967.07,
-        "days_on_market": 28
-      },
-      {
-        "title": "Mechanical Engineer - Power Generation",
-        "company": "H9 Technical Recruitment",
-        "salary_min": 38843.91,
-        "salary_max": 38843.91,
         "days_on_market": 29
       },
       {
@@ -1322,13 +1329,13 @@
         "company": "Systems Engineering and Assessment Limited",
         "salary_min": 67000.0,
         "salary_max": 67000.0,
-        "days_on_market": 29
+        "days_on_market": 30
       },
       {
-        "title": "Compliance Engineer",
-        "company": "SRT Marine Systems plc",
-        "salary_min": 40568.89,
-        "salary_max": 40568.89,
+        "title": "Mechanical Engineer - Power Generation",
+        "company": "H9 Technical Recruitment",
+        "salary_min": 38843.91,
+        "salary_max": 38843.91,
         "days_on_market": 30
       },
       {
@@ -1336,55 +1343,55 @@
         "company": "Systems Engineering and Assessment Limited",
         "salary_min": 65000.0,
         "salary_max": 65000.0,
-        "days_on_market": 30
+        "days_on_market": 31
+      },
+      {
+        "title": "Compliance Engineer",
+        "company": "SRT Marine Systems plc",
+        "salary_min": 40568.89,
+        "salary_max": 40568.89,
+        "days_on_market": 31
       },
       {
         "title": "Principal Civil Engineer",
         "company": "Flux Consulting",
         "salary_min": 50000.0,
         "salary_max": 60000.0,
-        "days_on_market": 33
+        "days_on_market": 34
       },
       {
         "title": "Senior Mechanical Engineer (Data Centre)",
         "company": "AECOM",
         "salary_min": 48660.62,
         "salary_max": 48660.62,
-        "days_on_market": 34
-      },
-      {
-        "title": "Senior Civil Engineer",
-        "company": "AECOM",
-        "salary_min": 42262.45,
-        "salary_max": 42262.45,
-        "days_on_market": 34
+        "days_on_market": 35
       },
       {
         "title": "Civil Engineer",
         "company": "AECOM",
         "salary_min": 37242.95,
         "salary_max": 37242.95,
-        "days_on_market": 34
+        "days_on_market": 35
+      },
+      {
+        "title": "Civil / Structural Engineer",
+        "company": "Caralex Recruitment Limited",
+        "salary_min": 65000.0,
+        "salary_max": 65000.0,
+        "days_on_market": 38
       },
       {
         "title": "Mechanical Engineer",
         "company": "AECOM",
         "salary_min": 43014.82,
         "salary_max": 43014.82,
-        "days_on_market": 37
+        "days_on_market": 38
       },
       {
         "title": "Principal Mechanical Engineer",
         "company": "AECOM",
         "salary_min": 51796.39,
         "salary_max": 51796.39,
-        "days_on_market": 37
-      },
-      {
-        "title": "Mechanical Engineering Team Lead",
-        "company": "Systems Engineering and Assessment Limited",
-        "salary_min": 60000.0,
-        "salary_max": 60000.0,
         "days_on_market": 38
       },
       {
@@ -1392,189 +1399,182 @@
         "company": "Systems Engineering and Assessment Limited",
         "salary_min": 62000.0,
         "salary_max": 62000.0,
-        "days_on_market": 38
+        "days_on_market": 39
       },
       {
-        "title": "Electro-Mechanical Engineering Level 6 Degree Apprenticeship 2027",
-        "company": "MBDA",
-        "salary_min": 23000.0,
-        "salary_max": 23000.0,
-        "days_on_market": 41
+        "title": "Mechanical Engineering Team Lead",
+        "company": "Systems Engineering and Assessment Limited",
+        "salary_min": 60000.0,
+        "salary_max": 60000.0,
+        "days_on_market": 39
       },
       {
         "title": "Mechanical Design Engineer",
         "company": "Certain Advantage",
         "salary_min": 104000.0,
         "salary_max": 104000.0,
-        "days_on_market": 44
+        "days_on_market": 45
       },
       {
         "title": "Manufacturing/Mechanical Engineers x 4 - Outside IR35",
         "company": "Infinity Systems Engineering LTD",
         "salary_min": 0.0,
         "salary_max": 130000.0,
-        "days_on_market": 46
+        "days_on_market": 47
       },
       {
         "title": "Associate Civil Engineer",
         "company": "Vertical Recruitment",
         "salary_min": 65000.0,
         "salary_max": 75000.0,
-        "days_on_market": 50
+        "days_on_market": 51
       },
       {
         "title": "Security & Compliance Manager",
         "company": "SRT Marine Systems plc",
         "salary_min": 56148.37,
         "salary_max": 56148.37,
-        "days_on_market": 51
+        "days_on_market": 52
       },
       {
         "title": "Associate to Associate Director Mechanical Engineer (Building Services)",
         "company": "WSP",
         "salary_min": 67451.98,
         "salary_max": 67451.98,
-        "days_on_market": 77
+        "days_on_market": 78
       },
       {
         "title": "Mechanical Engineer (Building Services)",
         "company": "WSP",
         "salary_min": 57019.14,
         "salary_max": 57019.14,
-        "days_on_market": 77
+        "days_on_market": 78
       },
       {
         "title": "Environmental (Regulatory/Compliance) Managing Associate (6PQE) Bristol/Any office",
         "company": "Freeths",
         "salary_min": 71709.87,
         "salary_max": 71709.87,
-        "days_on_market": 102
+        "days_on_market": 103
       },
       {
         "title": "Heavy Mechanical Engineer - Mobile",
         "company": "United Plant",
         "salary_min": 51845.82,
         "salary_max": 51845.82,
-        "days_on_market": 143
+        "days_on_market": 144
       },
       {
         "title": "Electrical & Electronics Engineers",
         "company": "Rolls-Royce",
         "salary_min": 55471.68,
         "salary_max": 55471.68,
-        "days_on_market": 161
+        "days_on_market": 162
       },
       {
         "title": "Civil Engineer",
         "company": "Flux Consulting",
         "salary_min": 45000.0,
         "salary_max": 55000.0,
-        "days_on_market": 161
+        "days_on_market": 162
       },
       {
         "title": "Principal Mechanical Engineer",
         "company": "Vertical Recruitment",
         "salary_min": 50000.0,
         "salary_max": 60000.0,
-        "days_on_market": 206
+        "days_on_market": 207
       },
       {
         "title": "Principal Mechanical Engineer",
         "company": "AECOM",
         "salary_min": 46650.13,
         "salary_max": 46650.13,
-        "days_on_market": 220
+        "days_on_market": 221
       },
       {
         "title": "Associate Director - Mechanical Engineering",
         "company": "AECOM",
         "salary_min": 63467.48,
         "salary_max": 63467.48,
-        "days_on_market": 220
+        "days_on_market": 221
       },
       {
         "title": "Qualified Civils Engineer",
         "company": "Fibre Networking Solutions",
         "salary_min": 41755.06,
         "salary_max": 41755.06,
-        "days_on_market": 310
+        "days_on_market": 311
       },
       {
         "title": "Senior Mechanical Engineer - Water",
         "company": "Stantec",
         "salary_min": 47962.53,
         "salary_max": 47962.53,
-        "days_on_market": 330
+        "days_on_market": 331
       },
       {
         "title": "Principal Civil Design Engineer - Transmission & Distribution",
         "company": "Stantec",
         "salary_min": 67130.34,
         "salary_max": 67130.34,
-        "days_on_market": 469
+        "days_on_market": 470
       },
       {
         "title": "Senior Mechanical Engineer - Contractor Network Talent Pool",
         "company": "Matter",
         "salary_min": 51183.38,
         "salary_max": 51183.38,
-        "days_on_market": 558
-      },
-      {
-        "title": "Electro-Mechanical Engineering - Level 6 Higher Degree Apprenticeship",
-        "company": "MBDA",
-        "salary_min": 18000.0,
-        "salary_max": 18000.0,
-        "days_on_market": 686
+        "days_on_market": 559
       }
     ]
   },
   {
     "category": "Construction",
-    "vacancies": 60,
-    "friction": 77.9,
+    "vacancies": 61,
+    "friction": 77.6,
     "target": 60,
     "jobs": [
+      {
+        "title": "Plumber (Responsive Repairs)",
+        "company": "Novus Property Solutions",
+        "salary_min": 12000.0,
+        "salary_max": 12000.0,
+        "days_on_market": 0
+      },
       {
         "title": "Plumber / Pipefitter",
         "company": "Fusion People",
         "salary_min": 0.0,
         "salary_max": 54080.0,
-        "days_on_market": 0
-      },
-      {
-        "title": "Plumber / Pipefitter",
-        "company": "Fusion People Ltd",
-        "salary_min": 54080.0,
-        "salary_max": 54080.0,
-        "days_on_market": 0
+        "days_on_market": 1
       },
       {
         "title": "Coach Builder",
         "company": "Ford & Stanley Talentwise",
         "salary_min": 56825.0,
         "salary_max": 56825.0,
-        "days_on_market": 0
+        "days_on_market": 1
+      },
+      {
+        "title": "Plumber / Pipefitter",
+        "company": "Fusion People Ltd",
+        "salary_min": 54080.0,
+        "salary_max": 54080.0,
+        "days_on_market": 1
       },
       {
         "title": "Plumber Multi",
         "company": "Daniel Owen Ltd",
         "salary_min": 45760.0,
         "salary_max": 49920.0,
-        "days_on_market": 0
+        "days_on_market": 1
       },
       {
         "title": "Electrician",
         "company": "LiveWest",
         "salary_min": 42015.0,
         "salary_max": 42015.0,
-        "days_on_market": 0
-      },
-      {
-        "title": "Plumber / Pipefitter",
-        "company": "Fusion People",
-        "salary_min": 0.0,
-        "salary_max": 54080.0,
         "days_on_market": 1
       },
       {
@@ -1582,34 +1582,34 @@
         "company": "HP4 Recruitment Ltd",
         "salary_min": 78000.0,
         "salary_max": 91000.0,
-        "days_on_market": 1
+        "days_on_market": 2
       },
       {
         "title": "Electrician",
         "company": "Cardo Group",
         "salary_min": 40000.0,
         "salary_max": 42000.0,
-        "days_on_market": 1
+        "days_on_market": 2
       },
       {
         "title": "Electrician",
         "company": "The Liverpool Recruitment Company",
         "salary_min": 58240.0,
         "salary_max": 58240.0,
-        "days_on_market": 1
+        "days_on_market": 2
+      },
+      {
+        "title": "Plumber / Pipefitter",
+        "company": "Fusion People",
+        "salary_min": 0.0,
+        "salary_max": 54080.0,
+        "days_on_market": 2
       },
       {
         "title": "Industrial Electrician",
         "company": "Gearing Recruitment Solutions Ltd",
         "salary_min": 72800.0,
         "salary_max": 78000.0,
-        "days_on_market": 2
-      },
-      {
-        "title": "Electrician",
-        "company": "Adler & Allan Ltd",
-        "salary_min": 33654.32,
-        "salary_max": 33654.32,
         "days_on_market": 3
       },
       {
@@ -1617,34 +1617,34 @@
         "company": "TAY Recruitment Ltd",
         "salary_min": 42000.0,
         "salary_max": 45000.0,
-        "days_on_market": 3
+        "days_on_market": 4
       },
       {
-        "title": "Domestic Plumber",
-        "company": "Ganymede Solutions",
-        "salary_min": 40120.0,
-        "salary_max": 40120.0,
-        "days_on_market": 9
+        "title": "Electrician",
+        "company": "Adler & Allan Ltd",
+        "salary_min": 33654.32,
+        "salary_max": 33654.32,
+        "days_on_market": 4
       },
       {
         "title": "Plumber",
         "company": "SMS Environmental",
         "salary_min": 30816.22,
         "salary_max": 30816.22,
-        "days_on_market": 9
+        "days_on_market": 10
+      },
+      {
+        "title": "Domestic Plumber",
+        "company": "Ganymede Solutions",
+        "salary_min": 40120.0,
+        "salary_max": 40120.0,
+        "days_on_market": 10
       },
       {
         "title": "Electrician",
         "company": "O'Neill & Brennan",
         "salary_min": 3.0,
         "salary_max": 3.0,
-        "days_on_market": 9
-      },
-      {
-        "title": "Domestic Plumber",
-        "company": "Ganymede Solutions",
-        "salary_min": 36720.0,
-        "salary_max": 40120.0,
         "days_on_market": 10
       },
       {
@@ -1652,34 +1652,27 @@
         "company": "Rydon",
         "salary_min": 30758.38,
         "salary_max": 30758.38,
-        "days_on_market": 10
+        "days_on_market": 11
       },
       {
         "title": "Domestic Plumber",
-        "company": "Ganymede",
+        "company": "Ganymede Solutions",
         "salary_min": 36720.0,
         "salary_max": 40120.0,
-        "days_on_market": 10
+        "days_on_market": 11
       },
       {
         "title": "Carpenter / Multi Trader",
         "company": "Daniel Owen Ltd",
         "salary_min": 36289.75,
         "salary_max": 36289.75,
-        "days_on_market": 10
-      },
-      {
-        "title": "Approved Electrician",
-        "company": "Robinson Brown Search Limited",
-        "salary_min": 43680.0,
-        "salary_max": 49920.0,
         "days_on_market": 11
       },
       {
-        "title": "Maintenance Plumber",
-        "company": "Rydon Group Holdings Ltd",
-        "salary_min": 31913.18,
-        "salary_max": 31913.18,
+        "title": "Domestic Plumber",
+        "company": "Ganymede",
+        "salary_min": 36720.0,
+        "salary_max": 40120.0,
         "days_on_market": 11
       },
       {
@@ -1687,97 +1680,104 @@
         "company": "TXM Recruit",
         "salary_min": 36720.0,
         "salary_max": 40120.0,
-        "days_on_market": 11
+        "days_on_market": 12
       },
       {
-        "title": "Electrician",
-        "company": "TAY Recruitment Ltd",
-        "salary_min": 42000.0,
-        "salary_max": 45000.0,
-        "days_on_market": 11
+        "title": "Maintenance Plumber",
+        "company": "Rydon Group Holdings Ltd",
+        "salary_min": 31913.18,
+        "salary_max": 31913.18,
+        "days_on_market": 12
       },
       {
         "title": "Maintenance Plumber",
         "company": "Rydon Group Ltd",
         "salary_min": 38000.0,
         "salary_max": 38000.0,
-        "days_on_market": 11
+        "days_on_market": 12
+      },
+      {
+        "title": "Electrician",
+        "company": "TAY Recruitment Ltd",
+        "salary_min": 42000.0,
+        "salary_max": 45000.0,
+        "days_on_market": 12
+      },
+      {
+        "title": "Approved Electrician",
+        "company": "Robinson Brown Search Limited",
+        "salary_min": 43680.0,
+        "salary_max": 49920.0,
+        "days_on_market": 12
       },
       {
         "title": "Electrician",
         "company": "Build Recruitment",
         "salary_min": 57200.0,
         "salary_max": 67600.0,
-        "days_on_market": 14
-      },
-      {
-        "title": "Electrician",
-        "company": "Think Recruitment",
-        "salary_min": 52000.0,
-        "salary_max": 52000.0,
-        "days_on_market": 14
+        "days_on_market": 15
       },
       {
         "title": "Electrician",
         "company": "Kingston Barnes Ltd",
         "salary_min": 58240.0,
         "salary_max": 58240.0,
-        "days_on_market": 14
+        "days_on_market": 15
+      },
+      {
+        "title": "Electrician",
+        "company": "Think Recruitment",
+        "salary_min": 52000.0,
+        "salary_max": 52000.0,
+        "days_on_market": 15
       },
       {
         "title": "Electrician",
         "company": "Career Makers",
         "salary_min": 45000.0,
         "salary_max": 45000.0,
-        "days_on_market": 15
+        "days_on_market": 16
       },
       {
         "title": "Electrician",
         "company": "Anglian Recruitment",
         "salary_min": 42769.15,
         "salary_max": 42769.15,
-        "days_on_market": 16
+        "days_on_market": 17
       },
       {
         "title": "Assistant Site Manager",
         "company": "Vistry Group PLC",
         "salary_min": 46562.17,
         "salary_max": 46562.17,
-        "days_on_market": 16
+        "days_on_market": 17
       },
       {
         "title": "Multi Skilled Plumber",
         "company": "Cardo Group",
         "salary_min": 31200.0,
         "salary_max": 35360.0,
-        "days_on_market": 17
+        "days_on_market": 18
       },
       {
         "title": "Electrician",
         "company": "Novus Property Solutions",
         "salary_min": 41600.0,
         "salary_max": 41600.0,
-        "days_on_market": 20
+        "days_on_market": 21
       },
       {
         "title": "Lead Electrician",
         "company": "Frontline Construction Recruitment",
         "salary_min": 67600.0,
         "salary_max": 78000.0,
-        "days_on_market": 21
+        "days_on_market": 22
       },
       {
         "title": "Plumber \u2013 SC Clearance",
         "company": "HP4 Recruitment Ltd",
         "salary_min": 78000.0,
         "salary_max": 91000.0,
-        "days_on_market": 21
-      },
-      {
-        "title": "Remedial Plumber / Water Hygiene Engineer - Bristol",
-        "company": "Attega Group Ltd",
-        "salary_min": 35000.0,
-        "salary_max": 42000.0,
         "days_on_market": 22
       },
       {
@@ -1785,34 +1785,34 @@
         "company": "KSD Support Services Ltd",
         "salary_min": 35000.0,
         "salary_max": 38000.0,
-        "days_on_market": 22
+        "days_on_market": 23
       },
       {
         "title": "Electrician",
         "company": "WeDo Business Services Ltd",
         "salary_min": 78000.0,
         "salary_max": 80600.0,
-        "days_on_market": 22
-      },
-      {
-        "title": "Electrician",
-        "company": "Interaction Recruitment",
-        "salary_min": 78000.0,
-        "salary_max": 78000.0,
-        "days_on_market": 22
+        "days_on_market": 23
       },
       {
         "title": "Electricians",
         "company": "1st Step",
         "salary_min": 56160.0,
         "salary_max": 56160.0,
-        "days_on_market": 22
+        "days_on_market": 23
+      },
+      {
+        "title": "Remedial Plumber / Water Hygiene Engineer - Bristol",
+        "company": "Attega Group Ltd",
+        "salary_min": 35000.0,
+        "salary_max": 42000.0,
+        "days_on_market": 23
       },
       {
         "title": "Electrician",
-        "company": "Alliance Homes Group",
-        "salary_min": 41422.0,
-        "salary_max": 41422.0,
+        "company": "Interaction Recruitment",
+        "salary_min": 78000.0,
+        "salary_max": 78000.0,
         "days_on_market": 23
       },
       {
@@ -1820,161 +1820,182 @@
         "company": "Huntek Ltd",
         "salary_min": 55000.0,
         "salary_max": 61000.0,
-        "days_on_market": 23
+        "days_on_market": 24
+      },
+      {
+        "title": "Electrician",
+        "company": "Alliance Homes Group",
+        "salary_min": 41422.0,
+        "salary_max": 41422.0,
+        "days_on_market": 24
       },
       {
         "title": "Electrician",
         "company": "RG Setsquare",
         "salary_min": 43000.0,
         "salary_max": 45000.0,
-        "days_on_market": 24
+        "days_on_market": 25
       },
       {
         "title": "Maintenance Electrician",
         "company": "Tarmac Trading Limited",
         "salary_min": 43527.43,
         "salary_max": 43527.43,
-        "days_on_market": 25
+        "days_on_market": 26
       },
       {
         "title": "Electrician",
         "company": "British Gas",
         "salary_min": 35007.64,
         "salary_max": 35007.64,
-        "days_on_market": 28
+        "days_on_market": 29
       },
       {
         "title": "Electrician",
         "company": "Bennett and Game Recruitment LTD",
         "salary_min": 40000.0,
         "salary_max": 45000.0,
-        "days_on_market": 28
+        "days_on_market": 29
       },
       {
         "title": "Remedial Plumber",
         "company": "Rock Compliance Ltd",
         "salary_min": 0.0,
         "salary_max": 39500.0,
-        "days_on_market": 29
+        "days_on_market": 30
       },
       {
         "title": "Electrician",
         "company": "British Gas",
         "salary_min": 35280.77,
         "salary_max": 35280.77,
-        "days_on_market": 30
+        "days_on_market": 31
       },
       {
         "title": "Electrician",
         "company": "British Gas",
         "salary_min": 36670.1,
         "salary_max": 36670.1,
-        "days_on_market": 30
+        "days_on_market": 31
       },
       {
         "title": "Plumber",
         "company": "Morson Edge",
         "salary_min": 41600.0,
         "salary_max": 42640.0,
-        "days_on_market": 35
+        "days_on_market": 36
       },
       {
         "title": "Electrician",
         "company": "Ian Williams",
         "salary_min": 40093.0,
         "salary_max": 44149.0,
-        "days_on_market": 36
+        "days_on_market": 37
       },
       {
         "title": "Electrician",
         "company": "Meridian Business Support Limited",
         "salary_min": 48917.0,
         "salary_max": 48917.0,
-        "days_on_market": 52
+        "days_on_market": 53
       },
       {
         "title": "Maintenance Plumber",
         "company": "Clifton College",
         "salary_min": 30000.0,
         "salary_max": 35000.0,
-        "days_on_market": 58
+        "days_on_market": 59
       },
       {
         "title": "Electrician",
         "company": "Alliance Homes Group",
         "salary_min": 41442.0,
         "salary_max": 41442.0,
-        "days_on_market": 63
+        "days_on_market": 64
       },
       {
         "title": "Commercial Electrician",
         "company": "Valoris Group Limited",
         "salary_min": 36694.2,
         "salary_max": 36694.2,
-        "days_on_market": 123
+        "days_on_market": 124
       },
       {
         "title": "Auto Electrician",
         "company": "Perfect Placement",
         "salary_min": 43000.0,
         "salary_max": 50000.0,
-        "days_on_market": 239
+        "days_on_market": 240
       },
       {
         "title": "Electrician",
         "company": "JT Recruit",
         "salary_min": 29000.0,
         "salary_max": 38000.0,
-        "days_on_market": 332
+        "days_on_market": 333
       },
       {
         "title": "Plumber in Bristol",
         "company": "TaskRabbit Plumbing",
         "salary_min": 91520.0,
         "salary_max": 91520.0,
-        "days_on_market": 771
-      },
-      {
-        "title": "Plumber",
-        "company": "HomeRun Plumber",
-        "salary_min": 35805.31,
-        "salary_max": 35805.31,
-        "days_on_market": 771
+        "days_on_market": 772
       },
       {
         "title": "Builder jobs in Bristol",
         "company": "HomeRun Builder",
         "salary_min": 41184.23,
         "salary_max": 41184.23,
-        "days_on_market": 771
+        "days_on_market": 772
+      },
+      {
+        "title": "Plumber",
+        "company": "HomeRun Plumber",
+        "salary_min": 35805.31,
+        "salary_max": 35805.31,
+        "days_on_market": 772
       },
       {
         "title": "Electrician jobs in Bristol",
         "company": "HomeRun Electrician",
         "salary_min": 38895.51,
         "salary_max": 38895.51,
-        "days_on_market": 771
+        "days_on_market": 772
       }
     ]
   },
   {
     "category": "Health",
-    "vacancies": 67,
-    "friction": 42.9,
+    "vacancies": 69,
+    "friction": 43.4,
     "target": 85,
     "jobs": [
+      {
+        "title": "Healthcare Assistant",
+        "company": "Medgen Ltd",
+        "salary_min": 25916.22,
+        "salary_max": 25916.22,
+        "days_on_market": 0
+      },
+      {
+        "title": "Mental Health Nurse (RMN) \u2013 Flexible Agency Shifts",
+        "company": "Medicare4U Ltd",
+        "salary_min": 43680.0,
+        "salary_max": 54080.0,
+        "days_on_market": 3
+      },
       {
         "title": "Registered Nurse (RGN / Staff Nurse) \u2013 Flexible Agency Shifts",
         "company": "Medicare4U Ltd",
         "salary_min": 43680.0,
         "salary_max": 54080.0,
-        "days_on_market": 2
+        "days_on_market": 3
       },
       {
-        "title": "Paediatric Registrar - Private Healthcare - Marylebone, London - Greater London",
-        "company": "Skilled Medical",
-        "salary_min": 37384.97,
-        "salary_max": 37384.97,
+        "title": "Registered Mental Health Nurse Male PICU",
+        "company": "Priory Healthcare",
+        "salary_min": 36176.0,
+        "salary_max": 38596.0,
         "days_on_market": 3
       },
       {
@@ -1982,27 +2003,13 @@
         "company": "Nuffield Health",
         "salary_min": 0.0,
         "salary_max": 30000.0,
-        "days_on_market": 3
-      },
-      {
-        "title": "Registered Nurse (rgn) - Bank - Care Home - Bristol",
-        "company": "Barchester Healthcare",
-        "salary_min": 50107.0,
-        "salary_max": 50107.0,
-        "days_on_market": 3
-      },
-      {
-        "title": "Healthcare Account Manager",
-        "company": "Nuffield Health",
-        "salary_min": 32186.83,
-        "salary_max": 32186.83,
         "days_on_market": 4
       },
       {
-        "title": "Registered Nurse (RGN) - Bank - Care Home",
-        "company": "Barchester Healthcare",
-        "salary_min": 50107.0,
-        "salary_max": 50107.0,
+        "title": "Paediatric Registrar - Private Healthcare - Marylebone, London - Greater London",
+        "company": "Skilled Medical",
+        "salary_min": 37384.97,
+        "salary_max": 37384.97,
         "days_on_market": 4
       },
       {
@@ -2010,434 +2017,448 @@
         "company": "Barchester Healthcare",
         "salary_min": 50918.0,
         "salary_max": 50918.0,
-        "days_on_market": 4
+        "days_on_market": 5
+      },
+      {
+        "title": "Healthcare Account Manager",
+        "company": "Nuffield Health",
+        "salary_min": 32186.83,
+        "salary_max": 32186.83,
+        "days_on_market": 5
       },
       {
         "title": "Healthcare Assistant",
         "company": "Spire Healthcare",
         "salary_min": 29523.76,
         "salary_max": 29523.76,
-        "days_on_market": 5
+        "days_on_market": 6
+      },
+      {
+        "title": "NICU Nurse Bristol",
+        "company": "Medacs Healthcare",
+        "salary_min": 52000.0,
+        "salary_max": 64480.0,
+        "days_on_market": 7
       },
       {
         "title": "Registered Nurse",
         "company": "Aria Healthcare",
         "salary_min": 21.0,
         "salary_max": 21.0,
-        "days_on_market": 11
+        "days_on_market": 12
       },
       {
         "title": "Specialist Doctor \u2013 Intensive Care / Senior Medical Officer (ICU)",
         "company": "Calvary",
         "salary_min": 123497.0,
         "salary_max": 123497.0,
-        "days_on_market": 13
+        "days_on_market": 14
       },
       {
         "title": "Healthcare Assistant",
         "company": "Spire Healthcare Ltd",
         "salary_min": 23563.55,
         "salary_max": 23563.55,
-        "days_on_market": 14
+        "days_on_market": 15
       },
       {
         "title": "Nurse Functional Assessor",
         "company": "SJB Medical",
         "salary_min": 45496.27,
         "salary_max": 45496.27,
-        "days_on_market": 14
+        "days_on_market": 15
       },
       {
         "title": "Registered Nurse (RGN) - Bank - Care Home",
         "company": "Barchester Healthcare",
         "salary_min": 50107.0,
         "salary_max": 50107.0,
-        "days_on_market": 17
+        "days_on_market": 18
       },
       {
         "title": "Healthcare Partnership Manager",
         "company": "IQVIA",
         "salary_min": 35716.56,
         "salary_max": 35716.56,
-        "days_on_market": 19
-      },
-      {
-        "title": "Part time Post-Doctoral Research Assistant - Sustainable Fashion and Behaviour Change (Fixed Term)",
-        "company": "Bath Spa University",
-        "salary_min": 39560.0,
-        "salary_max": 44352.0,
         "days_on_market": 20
-      },
-      {
-        "title": "Registered Nurse (RGN) - Bank - Care Home",
-        "company": "Barchester Healthcare",
-        "salary_min": 49857.0,
-        "salary_max": 49857.0,
-        "days_on_market": 24
       },
       {
         "title": "Nurse Injector",
         "company": "OPTICAL EXPRESS  LIMITED",
-        "salary_min": 46590.82,
-        "salary_max": 46590.82,
-        "days_on_market": 24
+        "salary_min": 46307.32,
+        "salary_max": 46307.32,
+        "days_on_market": 25
+      },
+      {
+        "title": "Surgical Medical Sales Representative",
+        "company": "Wallace Hind Selection LTD",
+        "salary_min": 45000.0,
+        "salary_max": 50000.0,
+        "days_on_market": 26
       },
       {
         "title": "Registered Nurse (AOD / Mental Health) Permanent Metro NSW - Greater London",
         "company": "Skilled Nursing",
         "salary_min": 41277.57,
         "salary_max": 41277.57,
-        "days_on_market": 26
-      },
-      {
-        "title": "Permanent Position - Paediatric Registered Nurse - North West Tasmania - Sponsorship Available! - Greater London",
-        "company": "Skilled Nursing",
-        "salary_min": 43719.59,
-        "salary_max": 43719.59,
-        "days_on_market": 26
-      },
-      {
-        "title": "Permenant Contract - Nurse Unit Manager (Aged Care) - Warracknabeal, VIC - Greater London",
-        "company": "Skilled Nursing",
-        "salary_min": 37287.34,
-        "salary_max": 37287.34,
-        "days_on_market": 26
-      },
-      {
-        "title": "Permanent Positions - Registered Nurses (Mental Health) - Sydney, NSW - UK/IE Nurses Welcome to Apply! - Greater London",
-        "company": "Skilled Nursing",
-        "salary_min": 49220.93,
-        "salary_max": 49220.93,
-        "days_on_market": 26
-      },
-      {
-        "title": "Nurse Practitioners - Permanent and Short-Term Contracts Australia-Wide - UK/IE Nurses Welcome to Apply! - Greater London",
-        "company": "Skilled Nursing",
-        "salary_min": 37049.25,
-        "salary_max": 37049.25,
-        "days_on_market": 26
+        "days_on_market": 27
       },
       {
         "title": "Clinical Nurse Consultant - Tasmania - Permanent Contract - Visa Sponsorship Available! - Greater London",
         "company": "Skilled Nursing",
         "salary_min": 63475.46,
         "salary_max": 63475.46,
-        "days_on_market": 26
-      },
-      {
-        "title": "Expression of Interest - ED Registered Nurses - QLD - Greater London",
-        "company": "Skilled Nursing",
-        "salary_min": 34781.55,
-        "salary_max": 34781.55,
-        "days_on_market": 26
-      },
-      {
-        "title": "Registered Nurse Multi-Purpose Centre - TAS - Permanent Role - Greater London",
-        "company": "Skilled Nursing",
-        "salary_min": 35396.33,
-        "salary_max": 35396.33,
-        "days_on_market": 26
-      },
-      {
-        "title": "Mental Health Nurses Permanent role - Seaside location - Greater London",
-        "company": "Skilled Nursing",
-        "salary_min": 41031.33,
-        "salary_max": 41031.33,
-        "days_on_market": 26
-      },
-      {
-        "title": "Mental Health Nurses Permanent Role - Seaside location - Greater London",
-        "company": "Skilled Nursing",
-        "salary_min": 45604.27,
-        "salary_max": 45604.27,
-        "days_on_market": 26
-      },
-      {
-        "title": "Registered Nurse \u2013 General Medical and Surgical Rergional & Remote VIC - Greater London",
-        "company": "Skilled Nursing",
-        "salary_min": 50795.48,
-        "salary_max": 50795.48,
-        "days_on_market": 26
-      },
-      {
-        "title": "Permanent contract - Registered Nurse - Ed - North West Tasmania - Greater London",
-        "company": "Skilled Nursing",
-        "salary_min": 43852.76,
-        "salary_max": 43852.76,
-        "days_on_market": 26
-      },
-      {
-        "title": "Permanent - Associate Nurse Unit Manager (ANUM) Paediatric - Tasmania - Greater London",
-        "company": "Skilled Nursing",
-        "salary_min": 40261.06,
-        "salary_max": 40261.06,
-        "days_on_market": 26
-      },
-      {
-        "title": "Registered Nurse/Registered Midwife - Permanent NorthenTAS - Greater London",
-        "company": "Skilled Nursing",
-        "salary_min": 42317.94,
-        "salary_max": 42317.94,
-        "days_on_market": 26
-      },
-      {
-        "title": "Enrolled Nurse (General Practice Nurse) *Permenant Contract* - Ocean Grove VIC - Greater London",
-        "company": "Skilled Nursing",
-        "salary_min": 40141.36,
-        "salary_max": 40141.36,
-        "days_on_market": 26
-      },
-      {
-        "title": "Clinical Nurse Specialist (Mental Health - Y-HiTH) - Permanent Contract - Tasmania - Sponsorship Available! - Greater London",
-        "company": "Skilled Nursing",
-        "salary_min": 43966.03,
-        "salary_max": 43966.03,
-        "days_on_market": 26
-      },
-      {
-        "title": "Permanent - Nurse Unit Manager - Department of Emergency Medicine - Mersey Community Hospital, Tasmania - Greater London",
-        "company": "Skilled Nursing",
-        "salary_min": 50199.15,
-        "salary_max": 50199.15,
-        "days_on_market": 26
-      },
-      {
-        "title": "Registered Nurse (Mental Health - CYMHS) - Permanent Contracts - Tasmania - Sponsorship Available! - Greater London",
-        "company": "Skilled Nursing",
-        "salary_min": 45668.16,
-        "salary_max": 45668.16,
-        "days_on_market": 26
-      },
-      {
-        "title": "Permanent - Clinical Nurse Specialist (Mental Health) - North West Regional Hospital, Tasmania - Greater London",
-        "company": "Skilled Nursing",
-        "salary_min": 42341.72,
-        "salary_max": 42341.72,
-        "days_on_market": 26
-      },
-      {
-        "title": "Registered Mental Health Nurse (Community) - Permanent Contracts - Melbourne - Sponsorship Available! - Greater London",
-        "company": "Skilled Nursing",
-        "salary_min": 40199.86,
-        "salary_max": 40199.86,
-        "days_on_market": 26
-      },
-      {
-        "title": "Permanent - Clinical Nurse Specialist (Mental Health Short Stay Unit) - Tasmania - Greater London",
-        "company": "Skilled Nursing",
-        "salary_min": 46503.19,
-        "salary_max": 46503.19,
-        "days_on_market": 26
-      },
-      {
-        "title": "Permenant Contract - Nurse Unit Manager (Acute/Urgent Care) - Warracknabeal, VIC - Greater London",
-        "company": "Skilled Nursing",
-        "salary_min": 41890.83,
-        "salary_max": 41890.83,
-        "days_on_market": 26
-      },
-      {
-        "title": "Permanent - Nurse Unit Manager - Flinders Island Multi-Purpose Centre, Tasmania - Greater London",
-        "company": "Skilled Nursing",
-        "salary_min": 33799.22,
-        "salary_max": 33799.22,
-        "days_on_market": 26
+        "days_on_market": 27
       },
       {
         "title": "Permanet contract- Registered Nurse - MPS ( ED and Aged care experience) - Tasmainia - Greater London",
         "company": "Skilled Nursing",
         "salary_min": 34975.34,
         "salary_max": 34975.34,
-        "days_on_market": 26
-      },
-      {
-        "title": "Permanent - Registered Nurse (Alcohol & Other Drug) - North West Tasmania - Greater London",
-        "company": "Skilled Nursing",
-        "salary_min": 31334.59,
-        "salary_max": 31334.59,
-        "days_on_market": 26
-      },
-      {
-        "title": "Registered Nurse (Mental Health) - Permanent Contracts - Melbourne - Sponsorship Available! - Greater London",
-        "company": "Skilled Nursing",
-        "salary_min": 34612.89,
-        "salary_max": 34612.89,
-        "days_on_market": 26
-      },
-      {
-        "title": "Permanent Placement - Community Registered Nurse - Deloraine District Hospital - TAS - Greater London",
-        "company": "Skilled Nursing",
-        "salary_min": 49016.18,
-        "salary_max": 49016.18,
-        "days_on_market": 26
-      },
-      {
-        "title": "Associate Nurse Unit Manager (ANUM) - Permanent Contract - Tasmania - Visa Sponsorship Available! - Greater London",
-        "company": "Skilled Nursing",
-        "salary_min": 68689.79,
-        "salary_max": 68689.79,
-        "days_on_market": 26
-      },
-      {
-        "title": "Permanent - Nurse Unit Manager - Department of Emergency Medicine - Mersey Community Hospital, Tasmania - Greater London",
-        "company": "Skilled Nursing",
-        "salary_min": 50983.01,
-        "salary_max": 50983.01,
-        "days_on_market": 26
-      },
-      {
-        "title": "Permanent - Registered Nurse (Multi Purposose Site) - Flinders Island, Tasmania *Sponsorship Available* - Greater London",
-        "company": "Skilled Nursing",
-        "salary_min": 37155.93,
-        "salary_max": 37155.93,
-        "days_on_market": 26
-      },
-      {
-        "title": "Clinical Nurse Consultant (Aged Care) - Permanent Contract - Tasmania - Visa Sponsorship Available! - Greater London",
-        "company": "Skilled Nursing",
-        "salary_min": 50680.42,
-        "salary_max": 50680.42,
-        "days_on_market": 26
-      },
-      {
-        "title": "Clinical Nurse Consultant - Aged Care - Permanent - Lyell House, West Coast District Hospital \u2013 Queenstown, Tasmania - Greater London",
-        "company": "Skilled Nursing",
-        "salary_min": 54441.0,
-        "salary_max": 54441.0,
-        "days_on_market": 26
-      },
-      {
-        "title": "Clinical Nurse Consultant (Palliative Care) - Permanent Contract - Tasmania - Visa Sponsorship Available! - Greater London",
-        "company": "Skilled Nursing",
-        "salary_min": 51603.42,
-        "salary_max": 51603.42,
-        "days_on_market": 26
-      },
-      {
-        "title": "Permanent Poisiton - Paediatric Registered Nurse - North Wesr Tasmania - Greater London",
-        "company": "Skilled Nursing",
-        "salary_min": 42691.97,
-        "salary_max": 42691.97,
-        "days_on_market": 26
+        "days_on_market": 27
       },
       {
         "title": "Registered Nurse (AOD / Mental Health) Permanent Metro NSW - Greater London",
         "company": "Skilled Nursing",
         "salary_min": 37388.43,
         "salary_max": 37388.43,
-        "days_on_market": 26
+        "days_on_market": 27
+      },
+      {
+        "title": "Permanent Positions - Registered Nurses (Mental Health) - Sydney, NSW - UK/IE Nurses Welcome to Apply! - Greater London",
+        "company": "Skilled Nursing",
+        "salary_min": 49220.93,
+        "salary_max": 49220.93,
+        "days_on_market": 27
+      },
+      {
+        "title": "Registered Nurse/Registered Midwife - Permanent NorthenTAS - Greater London",
+        "company": "Skilled Nursing",
+        "salary_min": 42317.94,
+        "salary_max": 42317.94,
+        "days_on_market": 27
+      },
+      {
+        "title": "Registered Nurse \u2013 General Medical and Surgical Rergional & Remote VIC - Greater London",
+        "company": "Skilled Nursing",
+        "salary_min": 50795.48,
+        "salary_max": 50795.48,
+        "days_on_market": 27
+      },
+      {
+        "title": "Expression of Interest - ED Registered Nurses - QLD - Greater London",
+        "company": "Skilled Nursing",
+        "salary_min": 34781.55,
+        "salary_max": 34781.55,
+        "days_on_market": 27
+      },
+      {
+        "title": "Mental Health Nurses Permanent role - Seaside location - Greater London",
+        "company": "Skilled Nursing",
+        "salary_min": 41031.33,
+        "salary_max": 41031.33,
+        "days_on_market": 27
+      },
+      {
+        "title": "Mental Health Nurses Permanent Role - Seaside location - Greater London",
+        "company": "Skilled Nursing",
+        "salary_min": 45604.27,
+        "salary_max": 45604.27,
+        "days_on_market": 27
+      },
+      {
+        "title": "Permenant Contract - Nurse Unit Manager (Aged Care) - Warracknabeal, VIC - Greater London",
+        "company": "Skilled Nursing",
+        "salary_min": 37287.34,
+        "salary_max": 37287.34,
+        "days_on_market": 27
+      },
+      {
+        "title": "Permanent Placement - Community Registered Nurse - Deloraine District Hospital - TAS - Greater London",
+        "company": "Skilled Nursing",
+        "salary_min": 49016.18,
+        "salary_max": 49016.18,
+        "days_on_market": 27
+      },
+      {
+        "title": "Nurse Practitioners - Permanent and Short-Term Contracts Australia-Wide - UK/IE Nurses Welcome to Apply! - Greater London",
+        "company": "Skilled Nursing",
+        "salary_min": 37049.25,
+        "salary_max": 37049.25,
+        "days_on_market": 27
+      },
+      {
+        "title": "Enrolled Nurse (General Practice Nurse) *Permenant Contract* - Ocean Grove VIC - Greater London",
+        "company": "Skilled Nursing",
+        "salary_min": 40141.36,
+        "salary_max": 40141.36,
+        "days_on_market": 27
+      },
+      {
+        "title": "Clinical Nurse Specialist (Mental Health - Y-HiTH) - Permanent Contract - Tasmania - Sponsorship Available! - Greater London",
+        "company": "Skilled Nursing",
+        "salary_min": 43966.03,
+        "salary_max": 43966.03,
+        "days_on_market": 27
+      },
+      {
+        "title": "Permanent - Clinical Nurse Specialist (Mental Health) - North West Regional Hospital, Tasmania - Greater London",
+        "company": "Skilled Nursing",
+        "salary_min": 42341.72,
+        "salary_max": 42341.72,
+        "days_on_market": 27
+      },
+      {
+        "title": "Permanent - Nurse Unit Manager - Flinders Island Multi-Purpose Centre, Tasmania - Greater London",
+        "company": "Skilled Nursing",
+        "salary_min": 33799.22,
+        "salary_max": 33799.22,
+        "days_on_market": 27
+      },
+      {
+        "title": "Registered Nurse (Mental Health - CYMHS) - Permanent Contracts - Tasmania - Sponsorship Available! - Greater London",
+        "company": "Skilled Nursing",
+        "salary_min": 45668.16,
+        "salary_max": 45668.16,
+        "days_on_market": 27
+      },
+      {
+        "title": "Permanent - Clinical Nurse Specialist (Mental Health Short Stay Unit) - Tasmania - Greater London",
+        "company": "Skilled Nursing",
+        "salary_min": 46503.19,
+        "salary_max": 46503.19,
+        "days_on_market": 27
+      },
+      {
+        "title": "Permenant Contract - Nurse Unit Manager (Acute/Urgent Care) - Warracknabeal, VIC - Greater London",
+        "company": "Skilled Nursing",
+        "salary_min": 41890.83,
+        "salary_max": 41890.83,
+        "days_on_market": 27
+      },
+      {
+        "title": "Permanent Position - Paediatric Registered Nurse - North West Tasmania - Sponsorship Available! - Greater London",
+        "company": "Skilled Nursing",
+        "salary_min": 43719.59,
+        "salary_max": 43719.59,
+        "days_on_market": 27
+      },
+      {
+        "title": "Registered Mental Health Nurse (Community) - Permanent Contracts - Melbourne - Sponsorship Available! - Greater London",
+        "company": "Skilled Nursing",
+        "salary_min": 40199.86,
+        "salary_max": 40199.86,
+        "days_on_market": 27
+      },
+      {
+        "title": "Permanent - Registered Nurse (Alcohol & Other Drug) - North West Tasmania - Greater London",
+        "company": "Skilled Nursing",
+        "salary_min": 31334.59,
+        "salary_max": 31334.59,
+        "days_on_market": 27
+      },
+      {
+        "title": "Registered Nurse (Mental Health) - Permanent Contracts - Melbourne - Sponsorship Available! - Greater London",
+        "company": "Skilled Nursing",
+        "salary_min": 34612.89,
+        "salary_max": 34612.89,
+        "days_on_market": 27
+      },
+      {
+        "title": "Clinical Nurse Consultant - Aged Care - Permanent - Lyell House, West Coast District Hospital \u2013 Queenstown, Tasmania - Greater London",
+        "company": "Skilled Nursing",
+        "salary_min": 54441.0,
+        "salary_max": 54441.0,
+        "days_on_market": 27
+      },
+      {
+        "title": "Permanent - Nurse Unit Manager - Department of Emergency Medicine - Mersey Community Hospital, Tasmania - Greater London",
+        "company": "Skilled Nursing",
+        "salary_min": 50199.15,
+        "salary_max": 50199.15,
+        "days_on_market": 27
+      },
+      {
+        "title": "Associate Nurse Unit Manager (ANUM) - Permanent Contract - Tasmania - Visa Sponsorship Available! - Greater London",
+        "company": "Skilled Nursing",
+        "salary_min": 68689.79,
+        "salary_max": 68689.79,
+        "days_on_market": 27
+      },
+      {
+        "title": "Permanent - Nurse Unit Manager - Department of Emergency Medicine - Mersey Community Hospital, Tasmania - Greater London",
+        "company": "Skilled Nursing",
+        "salary_min": 50983.01,
+        "salary_max": 50983.01,
+        "days_on_market": 27
+      },
+      {
+        "title": "Clinical Nurse Consultant (Aged Care) - Permanent Contract - Tasmania - Visa Sponsorship Available! - Greater London",
+        "company": "Skilled Nursing",
+        "salary_min": 50680.42,
+        "salary_max": 50680.42,
+        "days_on_market": 27
+      },
+      {
+        "title": "Permanent - Registered Nurse (Multi Purposose Site) - Flinders Island, Tasmania *Sponsorship Available* - Greater London",
+        "company": "Skilled Nursing",
+        "salary_min": 37155.93,
+        "salary_max": 37155.93,
+        "days_on_market": 27
+      },
+      {
+        "title": "Clinical Nurse Consultant (Palliative Care) - Permanent Contract - Tasmania - Visa Sponsorship Available! - Greater London",
+        "company": "Skilled Nursing",
+        "salary_min": 51603.42,
+        "salary_max": 51603.42,
+        "days_on_market": 27
+      },
+      {
+        "title": "Registered Nurse Multi-Purpose Centre - TAS - Permanent Role - Greater London",
+        "company": "Skilled Nursing",
+        "salary_min": 35396.33,
+        "salary_max": 35396.33,
+        "days_on_market": 27
+      },
+      {
+        "title": "Permanent contract - Registered Nurse - Ed - North West Tasmania - Greater London",
+        "company": "Skilled Nursing",
+        "salary_min": 43852.76,
+        "salary_max": 43852.76,
+        "days_on_market": 27
+      },
+      {
+        "title": "Permanent Poisiton - Paediatric Registered Nurse - North Wesr Tasmania - Greater London",
+        "company": "Skilled Nursing",
+        "salary_min": 42691.97,
+        "salary_max": 42691.97,
+        "days_on_market": 27
+      },
+      {
+        "title": "Permanent - Associate Nurse Unit Manager (ANUM) Paediatric - Tasmania - Greater London",
+        "company": "Skilled Nursing",
+        "salary_min": 40261.06,
+        "salary_max": 40261.06,
+        "days_on_market": 27
       },
       {
         "title": "Healthcare Assistant",
         "company": "Medgen Ltd",
         "salary_min": 41600.0,
         "salary_max": 49920.0,
-        "days_on_market": 31
+        "days_on_market": 32
       },
       {
         "title": "Nurse",
         "company": "GAIA RECRUITMENT LIMITED",
         "salary_min": 43000.0,
         "salary_max": 43000.0,
-        "days_on_market": 34
+        "days_on_market": 35
       },
       {
         "title": "Private Concierge Nurse \u2013 Collaborative VIP Healthcare Team",
         "company": "Medical Staff Talent",
         "salary_min": 60000.0,
         "salary_max": 60000.0,
-        "days_on_market": 37
+        "days_on_market": 38
       },
       {
         "title": "Mental Health Nurse",
         "company": "Prime Healthcare Solutions Ltd",
         "salary_min": 45760.0,
         "salary_max": 62400.0,
-        "days_on_market": 41
+        "days_on_market": 42
       },
       {
         "title": "Senior Consultant \u2013 Healthcare and Risk",
         "company": "Lockton",
         "salary_min": 44303.59,
         "salary_max": 44303.59,
-        "days_on_market": 44
+        "days_on_market": 45
       },
       {
         "title": "Healthcare Assistant",
         "company": "Spire Healthcare",
         "salary_min": 31512.18,
         "salary_max": 31512.18,
-        "days_on_market": 50
+        "days_on_market": 51
       },
       {
         "title": "Healthcare Assistant",
         "company": "Spire Healthcare",
         "salary_min": 27913.64,
         "salary_max": 27913.64,
-        "days_on_market": 51
+        "days_on_market": 52
       },
       {
         "title": "Healthcare Assistant YATE",
         "company": "Intelligence Recruitment",
         "salary_min": 31200.0,
         "salary_max": 45760.0,
-        "days_on_market": 63
+        "days_on_market": 64
       },
       {
         "title": "Seaborne Concierge Doctor \u2013 Luxury Itineraries",
         "company": "Medical Staff Talent",
         "salary_min": 240000.0,
         "salary_max": 240000.0,
-        "days_on_market": 67
+        "days_on_market": 68
       },
       {
         "title": "Lead Concierge Doctor for UHNW Principal",
         "company": "Medical Staff Talent",
         "salary_min": 240000.0,
         "salary_max": 240000.0,
-        "days_on_market": 67
+        "days_on_market": 68
+      },
+      {
+        "title": "Bank Registered Nurse",
+        "company": "Spire Healthcare",
+        "salary_min": 42842.47,
+        "salary_max": 42842.47,
+        "days_on_market": 71
       },
       {
         "title": "Healthcare Delivery Driver (Multi-Drop)",
         "company": "UPS",
         "salary_min": 28576.6,
         "salary_max": 28576.6,
-        "days_on_market": 76
+        "days_on_market": 77
       },
       {
         "title": "Consultant or Specialty Doctor \u2013 Haematology -UHBW",
         "company": "Direct Medics",
         "salary_min": 64683.47,
         "salary_max": 64683.47,
-        "days_on_market": 80
+        "days_on_market": 81
       },
       {
         "title": "Senior Healthcare Assistant",
         "company": "Advantage Angels",
         "salary_min": 36008.57,
         "salary_max": 36008.57,
-        "days_on_market": 113
+        "days_on_market": 114
       },
       {
         "title": "Mid-Senior Healthcare Professional",
         "company": "Hire Resolve.com",
         "salary_min": 40000.0,
         "salary_max": 70000.0,
-        "days_on_market": 347
+        "days_on_market": 348
       },
       {
         "title": "Specialty Doctor in Histopathology - Bristol",
         "company": "Pulse Healthcare",
         "salary_min": 55825.0,
         "salary_max": 90000.0,
-        "days_on_market": 678
+        "days_on_market": 679
       }
     ]
   },
   {
     "category": "Education",
-    "vacancies": 56,
-    "friction": 58.0,
+    "vacancies": 55,
+    "friction": 60.0,
     "target": 50,
     "jobs": [
       {
@@ -2445,48 +2466,34 @@
         "company": "Affinity Workforce",
         "salary_min": 31200.0,
         "salary_max": 53918.0,
-        "days_on_market": 2
+        "days_on_market": 3
       },
       {
         "title": "SEMH IT Teacher",
         "company": "Five Education Recruitment Limited",
         "salary_min": 39000.0,
         "salary_max": 65000.0,
-        "days_on_market": 3
+        "days_on_market": 4
       },
       {
         "title": "Primary Teacher",
         "company": "Affinity Workforce",
         "salary_min": 33800.0,
         "salary_max": 53918.0,
-        "days_on_market": 3
-      },
-      {
-        "title": "Secondary Teacher",
-        "company": "Affinity Workforce",
-        "salary_min": 33800.0,
-        "salary_max": 53918.0,
-        "days_on_market": 3
+        "days_on_market": 4
       },
       {
         "title": "History Teacher",
         "company": "Tradewind Recruitment",
         "salary_min": 39000.0,
         "salary_max": 59800.0,
-        "days_on_market": 6
+        "days_on_market": 7
       },
       {
         "title": "Lecturer/Assessor in Bricklaying",
         "company": "City of Bristol College",
         "salary_min": 35019.0,
         "salary_max": 43647.0,
-        "days_on_market": 6
-      },
-      {
-        "title": "English Teacher",
-        "company": "Tradewind Recruitment",
-        "salary_min": 36400.0,
-        "salary_max": 52000.0,
         "days_on_market": 7
       },
       {
@@ -2494,20 +2501,20 @@
         "company": "Tradewind Recruitment",
         "salary_min": 39000.0,
         "salary_max": 59800.0,
-        "days_on_market": 7
+        "days_on_market": 8
+      },
+      {
+        "title": "English Teacher",
+        "company": "Tradewind Recruitment",
+        "salary_min": 36400.0,
+        "salary_max": 52000.0,
+        "days_on_market": 8
       },
       {
         "title": "IT Teacher",
         "company": "Witherslack Group",
         "salary_min": 46641.15,
         "salary_max": 46641.15,
-        "days_on_market": 8
-      },
-      {
-        "title": "Lecturer/Senior Lecturer in Commercial Music",
-        "company": "Bath Spa University",
-        "salary_min": 45641.0,
-        "salary_max": 45641.0,
         "days_on_market": 9
       },
       {
@@ -2515,13 +2522,13 @@
         "company": "Witherslack Group",
         "salary_min": 47340.77,
         "salary_max": 47340.77,
-        "days_on_market": 9
+        "days_on_market": 10
       },
       {
-        "title": "Personal Development Tutor",
-        "company": "Dovetail And Slate Limited",
-        "salary_min": 33619.96,
-        "salary_max": 33619.96,
+        "title": "Lecturer/Senior Lecturer in Commercial Music",
+        "company": "Bath Spa University",
+        "salary_min": 45641.0,
+        "salary_max": 45641.0,
         "days_on_market": 10
       },
       {
@@ -2529,48 +2536,41 @@
         "company": "Teaching Personnel Ltd",
         "salary_min": 41600.0,
         "salary_max": 59800.0,
-        "days_on_market": 10
+        "days_on_market": 11
+      },
+      {
+        "title": "Personal Development Tutor",
+        "company": "Dovetail And Slate Limited",
+        "salary_min": 33619.96,
+        "salary_max": 33619.96,
+        "days_on_market": 11
       },
       {
         "title": "KS1 Teacher",
         "company": "Prospero Teaching",
         "salary_min": 29900.0,
         "salary_max": 36400.0,
-        "days_on_market": 10
+        "days_on_market": 11
       },
       {
         "title": "Construction Bricklaying Lecturer",
         "company": "Dovetail And Slate Limited",
         "salary_min": 37481.0,
         "salary_max": 37481.0,
-        "days_on_market": 11
+        "days_on_market": 12
       },
       {
         "title": "Lecturer Maths, Business, & Digital Skills - Prison Education",
         "company": "Dovetail And Slate Limited",
         "salary_min": 37000.0,
         "salary_max": 37000.0,
-        "days_on_market": 11
+        "days_on_market": 12
       },
       {
         "title": "Lecturer/Assessor in Early Years",
         "company": "City of Bristol College",
         "salary_min": 35019.0,
         "salary_max": 43647.0,
-        "days_on_market": 12
-      },
-      {
-        "title": "SEN Teacher to Work in Primary Resource Base",
-        "company": "Hanson Recruitment Ltd",
-        "salary_min": 39000.0,
-        "salary_max": 46800.0,
-        "days_on_market": 13
-      },
-      {
-        "title": "Early Years Teacher",
-        "company": "Hanson Recruitment Ltd",
-        "salary_min": 39000.0,
-        "salary_max": 46800.0,
         "days_on_market": 13
       },
       {
@@ -2578,62 +2578,69 @@
         "company": "Hanson Recruitment Ltd",
         "salary_min": 39000.0,
         "salary_max": 46800.0,
-        "days_on_market": 13
-      },
-      {
-        "title": "Secondary Teacher",
-        "company": "Hanson Recruitment Ltd",
-        "salary_min": 39000.0,
-        "salary_max": 46800.0,
-        "days_on_market": 13
-      },
-      {
-        "title": "Primary Teacher",
-        "company": "Hanson Recruitment Ltd",
-        "salary_min": 39000.0,
-        "salary_max": 46800.0,
-        "days_on_market": 13
-      },
-      {
-        "title": "Secondary Teacher",
-        "company": "Hanson Recruitment Ltd",
-        "salary_min": 39000.0,
-        "salary_max": 46800.0,
-        "days_on_market": 13
-      },
-      {
-        "title": "SEN Teacher",
-        "company": "Hanson Recruitment Ltd",
-        "salary_min": 39000.0,
-        "salary_max": 46800.0,
-        "days_on_market": 13
-      },
-      {
-        "title": "SEN Teacher",
-        "company": "Hanson Recruitment Ltd",
-        "salary_min": 39000.0,
-        "salary_max": 46800.0,
-        "days_on_market": 13
+        "days_on_market": 14
       },
       {
         "title": "Early Years Teacher",
         "company": "Hanson Recruitment Ltd",
         "salary_min": 39000.0,
         "salary_max": 46800.0,
-        "days_on_market": 13
+        "days_on_market": 14
+      },
+      {
+        "title": "Early Years Teacher",
+        "company": "Hanson Recruitment Ltd",
+        "salary_min": 39000.0,
+        "salary_max": 46800.0,
+        "days_on_market": 14
+      },
+      {
+        "title": "SEN Teacher to Work in Primary Resource Base",
+        "company": "Hanson Recruitment Ltd",
+        "salary_min": 39000.0,
+        "salary_max": 46800.0,
+        "days_on_market": 14
+      },
+      {
+        "title": "Secondary Teacher",
+        "company": "Hanson Recruitment Ltd",
+        "salary_min": 39000.0,
+        "salary_max": 46800.0,
+        "days_on_market": 14
       },
       {
         "title": "Primary Teacher",
         "company": "Hanson Recruitment Ltd",
         "salary_min": 39000.0,
         "salary_max": 46800.0,
-        "days_on_market": 13
+        "days_on_market": 14
+      },
+      {
+        "title": "Secondary Teacher",
+        "company": "Hanson Recruitment Ltd",
+        "salary_min": 39000.0,
+        "salary_max": 46800.0,
+        "days_on_market": 14
+      },
+      {
+        "title": "SEN Teacher",
+        "company": "Hanson Recruitment Ltd",
+        "salary_min": 39000.0,
+        "salary_max": 46800.0,
+        "days_on_market": 14
+      },
+      {
+        "title": "SEN Teacher",
+        "company": "Hanson Recruitment Ltd",
+        "salary_min": 39000.0,
+        "salary_max": 46800.0,
+        "days_on_market": 14
       },
       {
         "title": "Primary Teacher",
-        "company": "Monarch Education",
-        "salary_min": 43888.0,
-        "salary_max": 52000.0,
+        "company": "Hanson Recruitment Ltd",
+        "salary_min": 39000.0,
+        "salary_max": 46800.0,
         "days_on_market": 14
       },
       {
@@ -2641,48 +2648,48 @@
         "company": "City of Bristol College",
         "salary_min": 30451.0,
         "salary_max": 37953.0,
-        "days_on_market": 14
+        "days_on_market": 15
+      },
+      {
+        "title": "Primary Teacher",
+        "company": "Monarch Education",
+        "salary_min": 43888.0,
+        "salary_max": 52000.0,
+        "days_on_market": 15
       },
       {
         "title": "Lecturer in Health and Wellbeing",
         "company": "City of Bristol College",
         "salary_min": 22838.0,
         "salary_max": 28465.0,
-        "days_on_market": 14
+        "days_on_market": 15
       },
       {
         "title": "Teacher",
         "company": "Outcomes First Group",
         "salary_min": 40000.0,
         "salary_max": 40000.0,
-        "days_on_market": 15
-      },
-      {
-        "title": "Computer Science Teacher (TLR) Vacancy - Independent School in Bristol",
-        "company": "Marchant Recruitment",
-        "salary_min": 47899.13,
-        "salary_max": 47899.13,
-        "days_on_market": 15
-      },
-      {
-        "title": "Primary Teacher",
-        "company": "Simply Education",
-        "salary_min": 34069.0,
-        "salary_max": 50956.0,
-        "days_on_market": 15
+        "days_on_market": 16
       },
       {
         "title": "Primary Teacher",
         "company": "Affinity Workforce",
         "salary_min": 33800.0,
         "salary_max": 44460.0,
-        "days_on_market": 15
+        "days_on_market": 16
       },
       {
-        "title": "English Teacher",
-        "company": "Tradewind Recruitment",
-        "salary_min": 36400.0,
-        "salary_max": 52000.0,
+        "title": "Computer Science Teacher (TLR) Vacancy - Independent School in Bristol",
+        "company": "Marchant Recruitment",
+        "salary_min": 47899.13,
+        "salary_max": 47899.13,
+        "days_on_market": 16
+      },
+      {
+        "title": "Primary Teacher",
+        "company": "Simply Education",
+        "salary_min": 34069.0,
+        "salary_max": 50956.0,
         "days_on_market": 16
       },
       {
@@ -2690,69 +2697,69 @@
         "company": "Protocol Education",
         "salary_min": 44200.0,
         "salary_max": 49400.0,
-        "days_on_market": 16
+        "days_on_market": 17
+      },
+      {
+        "title": "English Teacher",
+        "company": "Tradewind Recruitment",
+        "salary_min": 36400.0,
+        "salary_max": 52000.0,
+        "days_on_market": 17
       },
       {
         "title": "Supply Teacher",
         "company": "Protocol Education",
         "salary_min": 39000.0,
         "salary_max": 57200.0,
-        "days_on_market": 16
+        "days_on_market": 17
       },
       {
         "title": "Supply Teacher",
         "company": "Protocol Education",
         "salary_min": 39000.0,
         "salary_max": 57200.0,
-        "days_on_market": 16
+        "days_on_market": 17
       },
       {
         "title": "Supply Teacher",
         "company": "Protocol Education",
         "salary_min": 39000.0,
         "salary_max": 57200.0,
-        "days_on_market": 18
+        "days_on_market": 19
       },
       {
         "title": "PPA Teacher",
         "company": "Protocol Education",
         "salary_min": 36400.0,
         "salary_max": 46800.0,
-        "days_on_market": 18
+        "days_on_market": 19
       },
       {
         "title": "Secondary Teacher",
         "company": "Vision for Education",
         "salary_min": 39000.0,
         "salary_max": 67600.0,
-        "days_on_market": 21
-      },
-      {
-        "title": "Unqualified Teacher",
-        "company": "Vision for Education",
-        "salary_min": 27300.0,
-        "salary_max": 32500.0,
-        "days_on_market": 21
+        "days_on_market": 22
       },
       {
         "title": "Primary Teacher",
         "company": "Vision for Education",
         "salary_min": 39000.0,
         "salary_max": 67600.0,
-        "days_on_market": 21
+        "days_on_market": 22
+      },
+      {
+        "title": "Unqualified Teacher",
+        "company": "Vision for Education",
+        "salary_min": 27300.0,
+        "salary_max": 32500.0,
+        "days_on_market": 22
       },
       {
         "title": "Music Teacher",
         "company": "Protocol Education",
         "salary_min": 46800.0,
         "salary_max": 62400.0,
-        "days_on_market": 21
-      },
-      {
-        "title": "Supply Teacher",
-        "company": "Monarch Education",
-        "salary_min": 39000.0,
-        "salary_max": 41600.0,
         "days_on_market": 22
       },
       {
@@ -2760,189 +2767,203 @@
         "company": "Monarch Education",
         "salary_min": 39000.0,
         "salary_max": 41600.0,
-        "days_on_market": 22
+        "days_on_market": 23
+      },
+      {
+        "title": "Supply Teacher",
+        "company": "Monarch Education",
+        "salary_min": 39000.0,
+        "salary_max": 41600.0,
+        "days_on_market": 23
       },
       {
         "title": "PE Teacher",
         "company": "Teaching Personnel Ltd",
         "salary_min": 33800.0,
         "salary_max": 39000.0,
-        "days_on_market": 24
+        "days_on_market": 25
       },
       {
         "title": "Supply Teacher",
         "company": "Hanson Recruitment Ltd",
         "salary_min": 39000.0,
         "salary_max": 46800.0,
-        "days_on_market": 27
+        "days_on_market": 28
       },
       {
         "title": "Senior Music Lecturer",
         "company": "Access Creative College",
         "salary_min": 42233.08,
         "salary_max": 42233.08,
-        "days_on_market": 27
+        "days_on_market": 28
       },
       {
         "title": "Business and Economics Teacher",
         "company": "Long-term Teachers Ltd",
         "salary_min": 46800.0,
         "salary_max": 65000.0,
-        "days_on_market": 29
+        "days_on_market": 30
       },
       {
         "title": "Electrical Installation Lecturer",
         "company": "City of Bristol College",
         "salary_min": 33677.0,
         "salary_max": 42094.0,
-        "days_on_market": 48
+        "days_on_market": 49
       },
       {
         "title": "Specialist Support Teacher Bristol",
         "company": "Phoenix Dyslexia Consulting",
         "salary_min": 83200.0,
         "salary_max": 104000.0,
-        "days_on_market": 53
-      },
-      {
-        "title": "Maths Tutor (Secondary levels & above)",
-        "company": "Tutor Doctor",
-        "salary_min": 35360.0,
-        "salary_max": 45760.0,
-        "days_on_market": 613
-      },
-      {
-        "title": "Primary Level Tutor (Literacy and Numeracy)",
-        "company": "Tutor Doctor",
-        "salary_min": 35360.0,
-        "salary_max": 45760.0,
-        "days_on_market": 613
-      },
-      {
-        "title": "English Tutor (Secondary Levels & above)",
-        "company": "Tutor Doctor",
-        "salary_min": 35360.0,
-        "salary_max": 47840.0,
-        "days_on_market": 613
+        "days_on_market": 54
       },
       {
         "title": "Special Education Needs Tutor",
         "company": "Tutor Doctor",
         "salary_min": 39520.0,
         "salary_max": 52000.0,
-        "days_on_market": 613
+        "days_on_market": 614
+      },
+      {
+        "title": "Maths Tutor (Secondary levels & above)",
+        "company": "Tutor Doctor",
+        "salary_min": 35360.0,
+        "salary_max": 45760.0,
+        "days_on_market": 614
+      },
+      {
+        "title": "Primary Level Tutor (Literacy and Numeracy)",
+        "company": "Tutor Doctor",
+        "salary_min": 35360.0,
+        "salary_max": 45760.0,
+        "days_on_market": 614
+      },
+      {
+        "title": "English Tutor (Secondary Levels & above)",
+        "company": "Tutor Doctor",
+        "salary_min": 35360.0,
+        "salary_max": 47840.0,
+        "days_on_market": 614
       }
     ]
   },
   {
     "category": "Finance",
-    "vacancies": 47,
-    "friction": 55.6,
+    "vacancies": 50,
+    "friction": 54.0,
     "target": 45,
     "jobs": [
+      {
+        "title": "Senior Internal Auditor",
+        "company": "Computershare",
+        "salary_min": 43416.49,
+        "salary_max": 43416.49,
+        "days_on_market": 0
+      },
       {
         "title": "Finance Administrator",
         "company": "Jane Gorse Recruitment Limited",
         "salary_min": 25837.0,
         "salary_max": 26000.0,
-        "days_on_market": 0
-      },
-      {
-        "title": "Finance Manager",
-        "company": "Robert Half",
-        "salary_min": 70000.0,
-        "salary_max": 80000.0,
-        "days_on_market": 0
+        "days_on_market": 1
       },
       {
         "title": "Night Auditor",
         "company": "Clayton Hotel Bristol",
         "salary_min": 29336.75,
         "salary_max": 29336.75,
-        "days_on_market": 0
+        "days_on_market": 1
+      },
+      {
+        "title": "Finance Manager",
+        "company": "Robert Half",
+        "salary_min": 70000.0,
+        "salary_max": 80000.0,
+        "days_on_market": 1
       },
       {
         "title": "Senior Management Accountant",
         "company": "Hays Senior Finance",
         "salary_min": 50000.0,
         "salary_max": 60000.0,
-        "days_on_market": 1
+        "days_on_market": 2
       },
       {
-        "title": "Finance Director",
-        "company": "Cabot Learning Federation",
-        "salary_min": 78608.34,
-        "salary_max": 78608.34,
-        "days_on_market": 2
+        "title": "Finance Manager",
+        "company": "Clarke Willmott",
+        "salary_min": 46253.91,
+        "salary_max": 46253.91,
+        "days_on_market": 3
       },
       {
         "title": "Qualified Auditor (Senior Associate) \u2013 Charities & Not-for-Profit (NFP)",
         "company": "Gravita",
         "salary_min": 59907.04,
         "salary_max": 59907.04,
-        "days_on_market": 2
+        "days_on_market": 3
       },
       {
         "title": "Global Accountant",
         "company": "Computershare",
         "salary_min": 39925.38,
         "salary_max": 39925.38,
-        "days_on_market": 2
+        "days_on_market": 3
       },
       {
         "title": "Finance Director",
         "company": "Alexander Mae  Ltd",
         "salary_min": 60000.0,
         "salary_max": 70000.0,
-        "days_on_market": 3
+        "days_on_market": 4
       },
       {
         "title": "Financial Accountant - Fixed term contract",
         "company": "Morgan McKinley",
         "salary_min": 39401.35,
         "salary_max": 39401.35,
-        "days_on_market": 4
+        "days_on_market": 5
+      },
+      {
+        "title": "Senior Management Accountant",
+        "company": "Hays Senior Finance",
+        "salary_min": 55000.0,
+        "salary_max": 60000.0,
+        "days_on_market": 5
       },
       {
         "title": "Interim Accountant",
         "company": "Morgan McKinley",
         "salary_min": 41340.45,
         "salary_max": 41340.45,
-        "days_on_market": 4
+        "days_on_market": 5
       },
       {
         "title": "Finance Business Partner",
         "company": "GKN Aerospace",
         "salary_min": 46506.83,
         "salary_max": 46506.83,
-        "days_on_market": 6
+        "days_on_market": 7
       },
       {
         "title": "Production Accountant",
         "company": "",
         "salary_min": 36868.71,
         "salary_max": 36868.71,
-        "days_on_market": 7
+        "days_on_market": 8
       },
       {
         "title": "Interim Accountant",
         "company": "Morgan McKinley ",
         "salary_min": 46663.48,
         "salary_max": 46663.48,
-        "days_on_market": 7
+        "days_on_market": 8
       },
       {
         "title": "Finance Officer",
         "company": "Citizens Advice Bristol",
         "salary_min": 38000.0,
         "salary_max": 38000.0,
-        "days_on_market": 7
-      },
-      {
-        "title": "Director Of Finance",
-        "company": "Pioneering People",
-        "salary_min": 0.0,
-        "salary_max": 105000.0,
         "days_on_market": 8
       },
       {
@@ -2950,111 +2971,111 @@
         "company": "Robert Half",
         "salary_min": 45000.0,
         "salary_max": 50000.0,
-        "days_on_market": 8
+        "days_on_market": 9
+      },
+      {
+        "title": "Director Of Finance",
+        "company": "Pioneering People",
+        "salary_min": 0.0,
+        "salary_max": 105000.0,
+        "days_on_market": 9
       },
       {
         "title": "Senior Finance Business Partner",
         "company": "Jones Lang LaSalle Limited",
         "salary_min": 68765.95,
         "salary_max": 68765.95,
-        "days_on_market": 10
-      },
-      {
-        "title": "Stock Accountant",
-        "company": "Nisbets",
-        "salary_min": 39978.23,
-        "salary_max": 39978.23,
-        "days_on_market": 14
-      },
-      {
-        "title": "Finance Manager",
-        "company": "Get Recruited  Ltd",
-        "salary_min": 65000.0,
-        "salary_max": 65000.0,
-        "days_on_market": 14
+        "days_on_market": 11
       },
       {
         "title": "Head of Finance",
         "company": "Empire Fighting Chance",
         "salary_min": 59387.92,
         "salary_max": 59387.92,
-        "days_on_market": 14
-      },
-      {
-        "title": "Finance Manager",
-        "company": "Get Recruited UK Ltd",
-        "salary_min": 50000.0,
-        "salary_max": 65000.0,
-        "days_on_market": 14
+        "days_on_market": 15
       },
       {
         "title": "Finance Manager",
         "company": "Get-Recruited  Ltd",
         "salary_min": 50000.0,
         "salary_max": 65000.0,
-        "days_on_market": 14
+        "days_on_market": 15
+      },
+      {
+        "title": "Finance Manager",
+        "company": "Get Recruited  Ltd",
+        "salary_min": 65000.0,
+        "salary_max": 65000.0,
+        "days_on_market": 15
+      },
+      {
+        "title": "Stock Accountant",
+        "company": "Nisbets",
+        "salary_min": 39978.23,
+        "salary_max": 39978.23,
+        "days_on_market": 15
+      },
+      {
+        "title": "Finance Manager",
+        "company": "Get Recruited UK Ltd",
+        "salary_min": 50000.0,
+        "salary_max": 65000.0,
+        "days_on_market": 15
       },
       {
         "title": "Night Auditor",
         "company": "IBIS",
         "salary_min": 24785.48,
         "salary_max": 24785.48,
-        "days_on_market": 15
+        "days_on_market": 16
       },
       {
         "title": "Director of Finance",
         "company": "Badminton School",
         "salary_min": 42931.51,
         "salary_max": 42931.51,
-        "days_on_market": 15
+        "days_on_market": 16
       },
       {
         "title": "Finance Operations Manager",
         "company": "Sanderson Recruitment",
         "salary_min": 65000.0,
         "salary_max": 65000.0,
-        "days_on_market": 16
+        "days_on_market": 17
       },
       {
         "title": "Finance Manager",
         "company": "Ashley Rees Associates",
         "salary_min": 55000.0,
         "salary_max": 60000.0,
-        "days_on_market": 16
+        "days_on_market": 17
       },
       {
         "title": "Finance Assistant",
         "company": "Red Recruitment",
         "salary_min": 0.0,
         "salary_max": 28059.0,
-        "days_on_market": 18
-      },
-      {
-        "title": "Finance Manager",
-        "company": "Pertemps",
-        "salary_min": 55099.34,
-        "salary_max": 55099.34,
-        "days_on_market": 18
+        "days_on_market": 19
       },
       {
         "title": "Finance Assistant",
         "company": "Red Recruitment",
         "salary_min": 28059.0,
         "salary_max": 28059.0,
-        "days_on_market": 18
+        "days_on_market": 19
+      },
+      {
+        "title": "Finance Manager",
+        "company": "Pertemps",
+        "salary_min": 55099.34,
+        "salary_max": 55099.34,
+        "days_on_market": 19
       },
       {
         "title": "Finance Manager",
         "company": "Alexander Mae  Ltd",
         "salary_min": 40000.0,
         "salary_max": 40000.0,
-        "days_on_market": 20
-      },
-      {
-        "title": "Graduate Trainee Accountant - ACA",
-        "company": "Graduate Recruitment Bureau",
-        "salary_min": 32000.0,
-        "salary_max": 32000.0,
         "days_on_market": 21
       },
       {
@@ -3062,154 +3083,161 @@
         "company": "Autograph Specialist Recruitment",
         "salary_min": 25162.19,
         "salary_max": 25162.19,
-        "days_on_market": 21
+        "days_on_market": 22
+      },
+      {
+        "title": "Graduate Trainee Accountant - ACA",
+        "company": "Graduate Recruitment Bureau",
+        "salary_min": 32000.0,
+        "salary_max": 32000.0,
+        "days_on_market": 22
       },
       {
         "title": "Finance Manager",
         "company": "ITSS Recruitment",
         "salary_min": 38000.0,
         "salary_max": 48000.0,
-        "days_on_market": 22
+        "days_on_market": 23
       },
       {
         "title": "Lead Accountant",
         "company": "Michael Page",
         "salary_min": 45000.0,
         "salary_max": 60000.0,
-        "days_on_market": 23
+        "days_on_market": 24
       },
       {
         "title": "Finance Director",
         "company": "FD Recruit",
         "salary_min": 80000.0,
         "salary_max": 100000.0,
-        "days_on_market": 24
+        "days_on_market": 25
       },
       {
         "title": "Finance Director",
         "company": "FD Recruit",
         "salary_min": 90000.0,
         "salary_max": 90000.0,
-        "days_on_market": 24
+        "days_on_market": 25
       },
       {
         "title": "Banking & Finance Senior Associate",
         "company": "Errington Legal",
         "salary_min": 56098.16,
         "salary_max": 56098.16,
-        "days_on_market": 27
+        "days_on_market": 28
       },
       {
         "title": "Assistant Management Accountant",
         "company": "Core 3 Ltd",
         "salary_min": 45000.0,
         "salary_max": 45000.0,
-        "days_on_market": 28
+        "days_on_market": 29
       },
       {
         "title": "Finance Director",
         "company": "Alexander Mae  Ltd",
         "salary_min": 70000.0,
         "salary_max": 70000.0,
-        "days_on_market": 30
+        "days_on_market": 31
       },
       {
         "title": "Finance Business Partner - Charity",
         "company": "The Soil Association",
         "salary_min": 42889.07,
         "salary_max": 42889.07,
-        "days_on_market": 35
+        "days_on_market": 36
+      },
+      {
+        "title": "Commercial Banking Director - Real Estate Finance",
+        "company": "Metrobank",
+        "salary_min": 56148.47,
+        "salary_max": 56148.47,
+        "days_on_market": 37
       },
       {
         "title": "Finance Manager",
         "company": "Core 3 Ltd",
         "salary_min": 65000.0,
         "salary_max": 65000.0,
-        "days_on_market": 39
+        "days_on_market": 40
       },
       {
         "title": "Finance Officer",
         "company": "Core 3 Ltd",
         "salary_min": 50000.0,
         "salary_max": 50000.0,
-        "days_on_market": 48
-      },
-      {
-        "title": "Management Accountant",
-        "company": "Core 3 Ltd",
-        "salary_min": 45000.0,
-        "salary_max": 45000.0,
-        "days_on_market": 48
+        "days_on_market": 49
       },
       {
         "title": "Senior Financial Accountant",
         "company": "Core 3 Ltd",
         "salary_min": 70000.0,
         "salary_max": 70000.0,
-        "days_on_market": 48
+        "days_on_market": 49
+      },
+      {
+        "title": "Management Accountant",
+        "company": "Core 3 Ltd",
+        "salary_min": 45000.0,
+        "salary_max": 45000.0,
+        "days_on_market": 49
       },
       {
         "title": "Senior Finance Professional (Multiple Opportunities)",
         "company": "Hire Resolve.com",
         "salary_min": 60000.0,
         "salary_max": 100000.0,
-        "days_on_market": 331
+        "days_on_market": 332
       },
       {
         "title": "Information Security and AI Auditor",
         "company": "Tempo Audits",
         "salary_min": 67461.37,
         "salary_max": 67461.37,
-        "days_on_market": 380
+        "days_on_market": 381
       },
       {
         "title": "Internal Auditor Assistant - Bristol - Placement - August 2024",
         "company": "RSM",
         "salary_min": 32710.22,
         "salary_max": 32710.22,
-        "days_on_market": 1185
+        "days_on_market": 1186
       }
     ]
   },
   {
     "category": "Legal",
-    "vacancies": 91,
-    "friction": 26.1,
+    "vacancies": 90,
+    "friction": 26.5,
     "target": 40,
     "jobs": [
+      {
+        "title": "Senior Corporate Lawyer",
+        "company": "Yolk Recruitment Ltd",
+        "salary_min": 0.0,
+        "salary_max": 110000.0,
+        "days_on_market": 0
+      },
       {
         "title": "Employment Solicitor",
         "company": "Yolk Recruitment",
         "salary_min": 50000.0,
         "salary_max": 60000.0,
-        "days_on_market": 0
+        "days_on_market": 1
       },
       {
         "title": "Family Solicitor",
         "company": "Executive Network Legal Limited",
         "salary_min": 49930.77,
         "salary_max": 49930.77,
-        "days_on_market": 0
+        "days_on_market": 1
       },
       {
         "title": "Residential Conveyancer/Solicitor - Bristol Based",
         "company": "Yolk Recruitment",
         "salary_min": 45000.0,
         "salary_max": 55000.0,
-        "days_on_market": 0
-      },
-      {
-        "title": "Employment Rights Lawyer",
-        "company": "Thompsons Solicitors",
-        "salary_min": 44364.0,
-        "salary_max": 47693.0,
-        "days_on_market": 1
-      },
-      {
-        "title": "Employment Lawyer",
-        "company": "Yolk Recruitment Limited",
-        "salary_min": 75000.0,
-        "salary_max": 75000.0,
         "days_on_market": 1
       },
       {
@@ -3217,167 +3245,174 @@
         "company": "Davies",
         "salary_min": 10400.0,
         "salary_max": 10400.0,
-        "days_on_market": 1
+        "days_on_market": 2
+      },
+      {
+        "title": "Employment Lawyer",
+        "company": "Yolk Recruitment Limited",
+        "salary_min": 75000.0,
+        "salary_max": 75000.0,
+        "days_on_market": 2
+      },
+      {
+        "title": "Employment Rights Lawyer",
+        "company": "Thompsons Solicitors",
+        "salary_min": 44364.0,
+        "salary_max": 47693.0,
+        "days_on_market": 2
       },
       {
         "title": "Corporate Associate Solicitor",
         "company": "ENL",
         "salary_min": 70000.0,
         "salary_max": 90000.0,
-        "days_on_market": 1
+        "days_on_market": 2
       },
       {
         "title": "Family Solicitor",
         "company": "ENL",
         "salary_min": 45000.0,
         "salary_max": 70000.0,
-        "days_on_market": 2
-      },
-      {
-        "title": "Recoveries Lawyer",
-        "company": "Keoghs LLP",
-        "salary_min": 54278.32,
-        "salary_max": 54278.32,
-        "days_on_market": 2
+        "days_on_market": 3
       },
       {
         "title": "Employment Lawyer",
         "company": "Yolk Recruitment",
         "salary_min": 75000.0,
         "salary_max": 75000.0,
-        "days_on_market": 2
+        "days_on_market": 3
+      },
+      {
+        "title": "Recoveries Lawyer",
+        "company": "Keoghs LLP",
+        "salary_min": 54278.32,
+        "salary_max": 54278.32,
+        "days_on_market": 3
       },
       {
         "title": "Professional Negligence Solicitor",
         "company": "G2 Legal Limited",
         "salary_min": 85027.25,
         "salary_max": 85027.25,
-        "days_on_market": 2
+        "days_on_market": 3
       },
       {
         "title": "Professional Negligence Solicitor",
         "company": "G2 Legal Limited",
         "salary_min": 78000.0,
         "salary_max": 90000.0,
-        "days_on_market": 3
+        "days_on_market": 4
       },
       {
         "title": "Personal Injury Solicitor",
         "company": "ENL",
         "salary_min": 70000.0,
         "salary_max": 90000.0,
-        "days_on_market": 4
+        "days_on_market": 5
       },
       {
         "title": "Criminal Defence Solicitor",
         "company": "G2 Legal Limited",
         "salary_min": 54824.16,
         "salary_max": 54824.16,
-        "days_on_market": 4
-      },
-      {
-        "title": "Senior Probate Solicitor",
-        "company": "Co-op Insurance",
-        "salary_min": 55000.0,
-        "salary_max": 55000.0,
-        "days_on_market": 6
+        "days_on_market": 5
       },
       {
         "title": "Lead Probate Solicitor",
         "company": "Co-op Insurance",
         "salary_min": 70000.0,
         "salary_max": 70000.0,
-        "days_on_market": 6
+        "days_on_market": 7
+      },
+      {
+        "title": "Senior Probate Solicitor",
+        "company": "Co-op Insurance",
+        "salary_min": 55000.0,
+        "salary_max": 55000.0,
+        "days_on_market": 7
       },
       {
         "title": "Paralegal",
         "company": "National Highways",
         "salary_min": 37110.0,
         "salary_max": 41670.0,
-        "days_on_market": 8
+        "days_on_market": 9
       },
       {
         "title": "Commercial Litigation Solicitor / FCILEx / Senior Paralegal",
         "company": "Chadwick Nott - East and West Midlands, NHC & East Anglia",
         "salary_min": 38000.0,
         "salary_max": 47000.0,
-        "days_on_market": 8
+        "days_on_market": 9
       },
       {
         "title": "Residential Property Solicitor",
         "company": "Mallory Pryce",
         "salary_min": 49373.21,
         "salary_max": 49373.21,
-        "days_on_market": 9
-      },
-      {
-        "title": "Associate Solicitor",
-        "company": "Sedgwick",
-        "salary_min": 54588.65,
-        "salary_max": 54588.65,
-        "days_on_market": 12
+        "days_on_market": 10
       },
       {
         "title": "Assistant Lawyer - Large Loss",
         "company": "Keoghs LLP",
         "salary_min": 40303.23,
         "salary_max": 40303.23,
-        "days_on_market": 12
+        "days_on_market": 13
+      },
+      {
+        "title": "Associate Solicitor",
+        "company": "Sedgwick",
+        "salary_min": 54588.65,
+        "salary_max": 54588.65,
+        "days_on_market": 13
       },
       {
         "title": "NQ Lawyer Personal injury (Multi Track Accidents)",
         "company": "Thompsons Solicitors",
         "salary_min": 35042.0,
         "salary_max": 35042.0,
-        "days_on_market": 12
-      },
-      {
-        "title": "Contract & Commercial Litigation Solicitor / FCILEx - Bristol",
-        "company": "Chadwick Nott - South West and South Wales",
-        "salary_min": 48164.26,
-        "salary_max": 48164.26,
-        "days_on_market": 14
+        "days_on_market": 13
       },
       {
         "title": "Employment Solicitor",
         "company": "Paradigm Employment Services",
         "salary_min": 40000.0,
         "salary_max": 60000.0,
-        "days_on_market": 14
+        "days_on_market": 15
+      },
+      {
+        "title": "Contract & Commercial Litigation Solicitor / FCILEx - Bristol",
+        "company": "Chadwick Nott - South West and South Wales",
+        "salary_min": 48164.26,
+        "salary_max": 48164.26,
+        "days_on_market": 15
       },
       {
         "title": "Professional Support Lawyer (Commercial) | Bristol",
         "company": "Chadwick Nott - South West and South Wales",
         "salary_min": 70341.92,
         "salary_max": 70341.92,
-        "days_on_market": 14
+        "days_on_market": 15
       },
       {
         "title": "Solicitor or Associate - Property Litigation - Bristol - Hybrid",
         "company": "Chadwick Nott - South West and South Wales",
         "salary_min": 60000.0,
         "salary_max": 70000.0,
-        "days_on_market": 15
+        "days_on_market": 16
       },
       {
         "title": "Criminal Defence Solicitor",
         "company": "G2 Legal Limited",
         "salary_min": 62000.0,
         "salary_max": 72000.0,
-        "days_on_market": 15
+        "days_on_market": 16
       },
       {
         "title": "Family Solicitor",
         "company": "Executive Network Legal Limited",
         "salary_min": 44196.45,
         "salary_max": 44196.45,
-        "days_on_market": 15
-      },
-      {
-        "title": "Professional Support Lawyer",
-        "company": "G2 Legal Limited",
-        "salary_min": 63607.63,
-        "salary_max": 63607.63,
         "days_on_market": 16
       },
       {
@@ -3385,41 +3420,34 @@
         "company": "National Highways",
         "salary_min": 84860.0,
         "salary_max": 84860.0,
-        "days_on_market": 16
+        "days_on_market": 17
+      },
+      {
+        "title": "Professional Support Lawyer",
+        "company": "G2 Legal Limited",
+        "salary_min": 63607.63,
+        "salary_max": 63607.63,
+        "days_on_market": 17
       },
       {
         "title": "Family Solicitor",
         "company": "ENL",
         "salary_min": 40000.0,
         "salary_max": 60000.0,
-        "days_on_market": 16
+        "days_on_market": 17
       },
       {
         "title": "Family Solicitor",
         "company": "G2 Legal Limited",
         "salary_min": 50745.42,
         "salary_max": 50745.42,
-        "days_on_market": 16
+        "days_on_market": 17
       },
       {
         "title": "Patent Paralegal \u2013 Bristol (c\u00a340,000  benefits | Hybrid)",
         "company": "Dawn Ellmore Employment",
         "salary_min": 32103.62,
         "salary_max": 32103.62,
-        "days_on_market": 16
-      },
-      {
-        "title": "Family Solicitor",
-        "company": "G2 Legal Limited",
-        "salary_min": 56981.8,
-        "salary_max": 56981.8,
-        "days_on_market": 17
-      },
-      {
-        "title": "Commercial Litigation Solicitor",
-        "company": "G2 Legal Limited",
-        "salary_min": 62231.41,
-        "salary_max": 62231.41,
         "days_on_market": 17
       },
       {
@@ -3427,41 +3455,48 @@
         "company": "NATIONAL HIGHWAYS LIMITED",
         "salary_min": 80000.0,
         "salary_max": 80000.0,
-        "days_on_market": 17
-      },
-      {
-        "title": "Family Solicitor",
-        "company": "G2 Legal Limited",
-        "salary_min": 54768.35,
-        "salary_max": 54768.35,
-        "days_on_market": 17
-      },
-      {
-        "title": "Personal Injury Paralegal (Remote)",
-        "company": "CRA Legal",
-        "salary_min": 27000.0,
-        "salary_max": 37000.0,
-        "days_on_market": 17
-      },
-      {
-        "title": "Personal Injury Senior Paralegal",
-        "company": "TSR Legal - South West",
-        "salary_min": 40000.0,
-        "salary_max": 40000.0,
-        "days_on_market": 17
+        "days_on_market": 18
       },
       {
         "title": "Professional Support Lawyer",
         "company": "G2 Legal Limited",
         "salary_min": 70000.0,
         "salary_max": 80000.0,
-        "days_on_market": 17
+        "days_on_market": 18
       },
       {
         "title": "Family Solicitor",
         "company": "G2 Legal Limited",
-        "salary_min": 58000.0,
-        "salary_max": 65000.0,
+        "salary_min": 54768.35,
+        "salary_max": 54768.35,
+        "days_on_market": 18
+      },
+      {
+        "title": "Personal Injury Senior Paralegal",
+        "company": "TSR Legal - South West",
+        "salary_min": 40000.0,
+        "salary_max": 40000.0,
+        "days_on_market": 18
+      },
+      {
+        "title": "Personal Injury Paralegal (Remote)",
+        "company": "CRA Legal",
+        "salary_min": 27000.0,
+        "salary_max": 37000.0,
+        "days_on_market": 18
+      },
+      {
+        "title": "Commercial Litigation Solicitor",
+        "company": "G2 Legal Limited",
+        "salary_min": 62231.41,
+        "salary_max": 62231.41,
+        "days_on_market": 18
+      },
+      {
+        "title": "Family Solicitor",
+        "company": "G2 Legal Limited",
+        "salary_min": 56981.8,
+        "salary_max": 56981.8,
         "days_on_market": 18
       },
       {
@@ -3469,20 +3504,20 @@
         "company": "G2 Legal Limited",
         "salary_min": 65000.0,
         "salary_max": 75000.0,
-        "days_on_market": 18
+        "days_on_market": 19
+      },
+      {
+        "title": "Family Solicitor",
+        "company": "G2 Legal Limited",
+        "salary_min": 58000.0,
+        "salary_max": 65000.0,
+        "days_on_market": 19
       },
       {
         "title": "Personal Injury Senior Paralegal",
         "company": "Chadwick Nott - East and West Midlands, NHC & East Anglia",
         "salary_min": 34000.0,
         "salary_max": 40000.0,
-        "days_on_market": 19
-      },
-      {
-        "title": "Personal Injury Paralegal (RTA)",
-        "company": "Chadwick Nott - East and West Midlands, NHC & East Anglia",
-        "salary_min": 24000.0,
-        "salary_max": 35000.0,
         "days_on_market": 20
       },
       {
@@ -3490,20 +3525,13 @@
         "company": "Chadwick Nott - East and West Midlands, NHC & East Anglia",
         "salary_min": 24000.0,
         "salary_max": 30000.0,
-        "days_on_market": 20
-      },
-      {
-        "title": "Family Law Solicitor",
-        "company": "Co-op Insurance",
-        "salary_min": 15600.0,
-        "salary_max": 15600.0,
         "days_on_market": 21
       },
       {
-        "title": "Construction Solicitor",
-        "company": "Austen Lloyd",
-        "salary_min": 60000.0,
-        "salary_max": 80000.0,
+        "title": "Personal Injury Paralegal (RTA)",
+        "company": "Chadwick Nott - East and West Midlands, NHC & East Anglia",
+        "salary_min": 24000.0,
+        "salary_max": 35000.0,
         "days_on_market": 21
       },
       {
@@ -3511,139 +3539,97 @@
         "company": "Red Recruitment",
         "salary_min": 49354.75,
         "salary_max": 49354.75,
-        "days_on_market": 21
+        "days_on_market": 22
+      },
+      {
+        "title": "Construction Solicitor",
+        "company": "Austen Lloyd",
+        "salary_min": 60000.0,
+        "salary_max": 80000.0,
+        "days_on_market": 22
       },
       {
         "title": "Non-cont Construction lawyers(Associate, Senior Associate & Legal Director-level) 2 \u2013 10 PQE BRISTOL",
         "company": "Farrar Levin Legal Recruitment",
         "salary_min": 0.0,
         "salary_max": 110000.0,
-        "days_on_market": 21
+        "days_on_market": 22
       },
       {
         "title": "Real Estate Litigation lawyer 1 years\u2019 PQE BRISTOL",
         "company": "Farrar Levin Legal Recruitment",
         "salary_min": 0.0,
         "salary_max": 78000.0,
-        "days_on_market": 21
+        "days_on_market": 22
+      },
+      {
+        "title": "Family Law Solicitor",
+        "company": "Co-op Insurance",
+        "salary_min": 15600.0,
+        "salary_max": 15600.0,
+        "days_on_market": 22
       },
       {
         "title": "Commercial Solicitor/Paralegal",
         "company": "Red Recruitment",
         "salary_min": 104000.0,
         "salary_max": 182000.0,
-        "days_on_market": 22
-      },
-      {
-        "title": "Health and Welfare Solicitor",
-        "company": "G2 Legal Limited",
-        "salary_min": 42375.17,
-        "salary_max": 42375.17,
-        "days_on_market": 22
+        "days_on_market": 23
       },
       {
         "title": "Commercial Real Estate lawyer NQ \u2013 4 years\u2019 PQE BRISTOL",
         "company": "Farrar Levin Legal Recruitment",
         "salary_min": 60364.29,
         "salary_max": 60364.29,
-        "days_on_market": 22
+        "days_on_market": 23
+      },
+      {
+        "title": "Health and Welfare Solicitor",
+        "company": "G2 Legal Limited",
+        "salary_min": 42375.17,
+        "salary_max": 42375.17,
+        "days_on_market": 23
       },
       {
         "title": "Claimant Clinical Negligence Lawyer NQ \u2013 4 years\u2019 PQE BRISTOL",
         "company": "Farrar Levin Legal Recruitment",
         "salary_min": 41808.93,
         "salary_max": 41808.93,
-        "days_on_market": 22
-      },
-      {
-        "title": "Planning lawyer 5 years\u2019 PQE BRISTOL",
-        "company": "Farrar Levin Legal Recruitment",
-        "salary_min": 60609.39,
-        "salary_max": 60609.39,
-        "days_on_market": 22
+        "days_on_market": 23
       },
       {
         "title": "Corporate Tax lawyer 3 years\u2019 PQE BRISTOL",
         "company": "Farrar Levin Legal Recruitment",
         "salary_min": 79332.0,
         "salary_max": 79332.0,
-        "days_on_market": 22
+        "days_on_market": 23
+      },
+      {
+        "title": "Planning lawyer 5 years\u2019 PQE BRISTOL",
+        "company": "Farrar Levin Legal Recruitment",
+        "salary_min": 60609.39,
+        "salary_max": 60609.39,
+        "days_on_market": 23
       },
       {
         "title": "Pensions lawyers x 3 (Solicitor, Associate & Senior Associate required) NQ PQE BRISTOL",
         "company": "Farrar Levin Legal Recruitment",
         "salary_min": 62238.24,
         "salary_max": 62238.24,
-        "days_on_market": 22
+        "days_on_market": 23
       },
       {
         "title": "Commercial Litigation Lawyer/Paralegal: Leeds/Bristol/Cardiff",
         "company": "Simpson Judge Ltd",
         "salary_min": 38000.0,
         "salary_max": 60000.0,
-        "days_on_market": 23
+        "days_on_market": 24
       },
       {
         "title": "Health and Welfare Solicitor",
         "company": "G2 Legal Limited",
         "salary_min": 55000.0,
         "salary_max": 68000.0,
-        "days_on_market": 23
-      },
-      {
-        "title": "Funds Solicitor",
-        "company": "G2 Legal Limited",
-        "salary_min": 56455.39,
-        "salary_max": 56455.39,
-        "days_on_market": 24
-      },
-      {
-        "title": "Employment Solicitor",
-        "company": "G2 Legal Limited",
-        "salary_min": 64131.77,
-        "salary_max": 64131.77,
-        "days_on_market": 24
-      },
-      {
-        "title": "Conveyancing Solicitor",
-        "company": "G2 Legal Limited",
-        "salary_min": 47141.91,
-        "salary_max": 47141.91,
-        "days_on_market": 24
-      },
-      {
-        "title": "Employment Solicitor",
-        "company": "JMC Legal Recruitment",
-        "salary_min": 63000.0,
-        "salary_max": 75000.0,
-        "days_on_market": 24
-      },
-      {
-        "title": "Private Client Solicitor",
-        "company": "G2 Legal Limited",
-        "salary_min": 64394.5,
-        "salary_max": 64394.5,
-        "days_on_market": 24
-      },
-      {
-        "title": "Real Estate Solicitor / Associate",
-        "company": "JMC Legal Recruitment",
-        "salary_min": 67000.0,
-        "salary_max": 78000.0,
-        "days_on_market": 24
-      },
-      {
-        "title": "Clinical Negligence Solicitor",
-        "company": "JMC Legal Recruitment",
-        "salary_min": 60000.0,
-        "salary_max": 72500.0,
-        "days_on_market": 24
-      },
-      {
-        "title": "Property Litigation Solicitor",
-        "company": "G2 Legal Limited",
-        "salary_min": 49727.24,
-        "salary_max": 49727.24,
         "days_on_market": 24
       },
       {
@@ -3651,34 +3637,62 @@
         "company": "G2 Legal Limited",
         "salary_min": 85197.95,
         "salary_max": 85197.95,
-        "days_on_market": 24
-      },
-      {
-        "title": "Conveyancing Solicitor",
-        "company": "G2 Legal Limited",
-        "salary_min": 39000.0,
-        "salary_max": 49000.0,
-        "days_on_market": 25
-      },
-      {
-        "title": "Private Client Solicitor",
-        "company": "G2 Legal Limited",
-        "salary_min": 63000.0,
-        "salary_max": 73000.0,
-        "days_on_market": 25
-      },
-      {
-        "title": "Corporate Solicitor",
-        "company": "G2 Legal Limited",
-        "salary_min": 90000.0,
-        "salary_max": 110000.0,
         "days_on_market": 25
       },
       {
         "title": "Employment Solicitor",
         "company": "G2 Legal Limited",
-        "salary_min": 65000.0,
+        "salary_min": 64131.77,
+        "salary_max": 64131.77,
+        "days_on_market": 25
+      },
+      {
+        "title": "Conveyancing Solicitor",
+        "company": "G2 Legal Limited",
+        "salary_min": 47141.91,
+        "salary_max": 47141.91,
+        "days_on_market": 25
+      },
+      {
+        "title": "Employment Solicitor",
+        "company": "JMC Legal Recruitment",
+        "salary_min": 63000.0,
         "salary_max": 75000.0,
+        "days_on_market": 25
+      },
+      {
+        "title": "Funds Solicitor",
+        "company": "G2 Legal Limited",
+        "salary_min": 56455.39,
+        "salary_max": 56455.39,
+        "days_on_market": 25
+      },
+      {
+        "title": "Private Client Solicitor",
+        "company": "G2 Legal Limited",
+        "salary_min": 64394.5,
+        "salary_max": 64394.5,
+        "days_on_market": 25
+      },
+      {
+        "title": "Property Litigation Solicitor",
+        "company": "G2 Legal Limited",
+        "salary_min": 49727.24,
+        "salary_max": 49727.24,
+        "days_on_market": 25
+      },
+      {
+        "title": "Real Estate Solicitor / Associate",
+        "company": "JMC Legal Recruitment",
+        "salary_min": 67000.0,
+        "salary_max": 78000.0,
+        "days_on_market": 25
+      },
+      {
+        "title": "Clinical Negligence Solicitor",
+        "company": "JMC Legal Recruitment",
+        "salary_min": 60000.0,
+        "salary_max": 72500.0,
         "days_on_market": 25
       },
       {
@@ -3686,154 +3700,168 @@
         "company": "G2 Legal Limited",
         "salary_min": 62000.0,
         "salary_max": 72000.0,
-        "days_on_market": 25
+        "days_on_market": 26
+      },
+      {
+        "title": "Employment Solicitor",
+        "company": "G2 Legal Limited",
+        "salary_min": 65000.0,
+        "salary_max": 75000.0,
+        "days_on_market": 26
+      },
+      {
+        "title": "Private Client Solicitor",
+        "company": "G2 Legal Limited",
+        "salary_min": 63000.0,
+        "salary_max": 73000.0,
+        "days_on_market": 26
+      },
+      {
+        "title": "Corporate Solicitor",
+        "company": "G2 Legal Limited",
+        "salary_min": 90000.0,
+        "salary_max": 110000.0,
+        "days_on_market": 26
       },
       {
         "title": "Funds Solicitor",
         "company": "G2 Legal Limited",
         "salary_min": 98000.0,
         "salary_max": 108000.0,
-        "days_on_market": 25
+        "days_on_market": 26
       },
       {
-        "title": "Employment Solicitor",
+        "title": "Conveyancing Solicitor",
         "company": "G2 Legal Limited",
-        "salary_min": 60010.43,
-        "salary_max": 60010.43,
-        "days_on_market": 27
+        "salary_min": 39000.0,
+        "salary_max": 49000.0,
+        "days_on_market": 26
       },
       {
         "title": "Personal Injury Solicitor",
         "company": "Spirehouse",
         "salary_min": 34000.0,
         "salary_max": 49000.0,
-        "days_on_market": 27
+        "days_on_market": 28
       },
       {
         "title": "Consultant Property Solicitor",
         "company": "Eden Conveyancing",
         "salary_min": 55000.0,
         "salary_max": 125000.0,
-        "days_on_market": 28
+        "days_on_market": 29
       },
       {
         "title": "Paralegal",
         "company": "Sedgwick",
         "salary_min": 31144.55,
         "salary_max": 31144.55,
-        "days_on_market": 29
+        "days_on_market": 30
       },
       {
         "title": "Professional Indemnity Solicitor",
         "company": "Yolk Recruitment Limited",
         "salary_min": 75000.0,
         "salary_max": 75000.0,
-        "days_on_market": 30
-      },
-      {
-        "title": "Personal Injury Paralegal",
-        "company": "Yolk Recruitment Limited",
-        "salary_min": 30000.0,
-        "salary_max": 30000.0,
-        "days_on_market": 35
+        "days_on_market": 31
       },
       {
         "title": "Commercial Litigation - Paralegal",
         "company": "Clarke Willmott",
         "salary_min": 31360.63,
         "salary_max": 31360.63,
-        "days_on_market": 35
+        "days_on_market": 36
+      },
+      {
+        "title": "Personal Injury Paralegal",
+        "company": "Yolk Recruitment Limited",
+        "salary_min": 30000.0,
+        "salary_max": 30000.0,
+        "days_on_market": 36
       },
       {
         "title": "Professional Support Lawyer - Commercial",
         "company": "Foot Anstey",
         "salary_min": 53601.98,
         "salary_max": 53601.98,
-        "days_on_market": 40
+        "days_on_market": 41
       },
       {
         "title": "Property Liability Paralegal",
         "company": "Davies",
         "salary_min": 10400.0,
         "salary_max": 10400.0,
-        "days_on_market": 44
-      },
-      {
-        "title": "Paralegal - Commercial",
-        "company": "Foot Anstey",
-        "salary_min": 30974.82,
-        "salary_max": 30974.82,
-        "days_on_market": 47
+        "days_on_market": 45
       },
       {
         "title": "Assistant Lawyer - Large Loss",
         "company": "Davies",
         "salary_min": 10400.0,
         "salary_max": 10400.0,
-        "days_on_market": 50
+        "days_on_market": 51
       },
       {
         "title": "Court of Protection Lawyer",
         "company": "Yolk Recruitment Limited",
         "salary_min": 60000.0,
         "salary_max": 60000.0,
-        "days_on_market": 51
+        "days_on_market": 52
       },
       {
         "title": "Private Client Associate Lawyer",
         "company": "Yolk Recruitment Limited",
         "salary_min": 75000.0,
         "salary_max": 75000.0,
-        "days_on_market": 51
+        "days_on_market": 52
       },
       {
         "title": "Employment Solicitor",
         "company": "KC KL Consulting Group",
         "salary_min": 57137.48,
         "salary_max": 57137.48,
-        "days_on_market": 52
+        "days_on_market": 53
       },
       {
         "title": "Commercial Property Solicitor",
         "company": "Ambitiousgroup",
         "salary_min": 60000.0,
         "salary_max": 60000.0,
-        "days_on_market": 61
+        "days_on_market": 62
       },
       {
         "title": "Dispute Resolution Solicitor",
         "company": "Ambitiousgroup",
         "salary_min": 60000.0,
         "salary_max": 60000.0,
-        "days_on_market": 147
+        "days_on_market": 148
       },
       {
         "title": "Qualified Property Lawyer",
         "company": "Lyons Bowe",
         "salary_min": 35000.0,
         "salary_max": 45000.0,
-        "days_on_market": 469
+        "days_on_market": 470
       }
     ]
   },
   {
     "category": "Legacy (Tourism/Retail)",
-    "vacancies": 63,
-    "friction": 15.2,
+    "vacancies": 62,
+    "friction": 16.7,
     "target": 30,
     "jobs": [
+      {
+        "title": "Retail Optical Assistant",
+        "company": "Vision Express",
+        "salary_min": 30902.39,
+        "salary_max": 30902.39,
+        "days_on_market": 0
+      },
       {
         "title": "Hotel Services Director",
         "company": "Active Care Group",
         "salary_min": 45000.0,
         "salary_max": 55000.0,
-        "days_on_market": 0
-      },
-      {
-        "title": "Waiter/Waitress - Pho - Bristol Cribbs Causeway",
-        "company": "Pho Restaurants",
-        "salary_min": 0.0,
-        "salary_max": 31428.0,
         "days_on_market": 1
       },
       {
@@ -3841,111 +3869,90 @@
         "company": "Entain",
         "salary_min": 30137.52,
         "salary_max": 30137.52,
-        "days_on_market": 1
+        "days_on_market": 2
+      },
+      {
+        "title": "Waiter/Waitress - Pho - Bristol Cribbs Causeway",
+        "company": "Pho Restaurants",
+        "salary_min": 0.0,
+        "salary_max": 31428.0,
+        "days_on_market": 2
       },
       {
         "title": "Waiter/Waitress - The Mall, Cribbs Causeway, Patchway",
         "company": "Pho",
         "salary_min": 0.0,
         "salary_max": 31428.0,
-        "days_on_market": 1
+        "days_on_market": 2
       },
       {
         "title": "Retail ESEL Surveyor",
         "company": "TXP Technology x People",
         "salary_min": 46800.0,
         "salary_max": 46800.0,
-        "days_on_market": 2
-      },
-      {
-        "title": "Retail ESEL Surveyor",
-        "company": "TXP",
-        "salary_min": 46800.0,
-        "salary_max": 46800.0,
-        "days_on_market": 2
-      },
-      {
-        "title": "Retail Sales Advisor",
-        "company": "Nisbets",
-        "salary_min": 28280.0,
-        "salary_max": 28280.0,
-        "days_on_market": 2
+        "days_on_market": 3
       },
       {
         "title": "Waiter/Waitress",
         "company": "Pho",
         "salary_min": 0.0,
         "salary_max": 31428.0,
-        "days_on_market": 2
+        "days_on_market": 3
       },
       {
-        "title": "Full Time Server/Waiter/Waitress",
-        "company": "The Big Table",
-        "salary_min": 28304.61,
-        "salary_max": 28304.61,
-        "days_on_market": 2
+        "title": "Retail ESEL Surveyor",
+        "company": "TXP",
+        "salary_min": 46800.0,
+        "salary_max": 46800.0,
+        "days_on_market": 3
+      },
+      {
+        "title": "Retail Sales Advisor",
+        "company": "Nisbets",
+        "salary_min": 28280.0,
+        "salary_max": 28280.0,
+        "days_on_market": 3
       },
       {
         "title": "Retail Sales Assistant",
         "company": "Yours Clothing Limited",
         "salary_min": 26832.0,
         "salary_max": 26832.0,
-        "days_on_market": 3
-      },
-      {
-        "title": "Sports & Retail Manager - Bristol",
-        "company": "Mad Swans",
-        "salary_min": 33923.26,
-        "salary_max": 33923.26,
-        "days_on_market": 3
+        "days_on_market": 4
       },
       {
         "title": "Field Service Engineer \u2013 Smart Retail & Vending",
         "company": "Compass UK & Ireland",
         "salary_min": 49999.0,
         "salary_max": 49999.0,
-        "days_on_market": 3
-      },
-      {
-        "title": "Retail Optical Assistant",
-        "company": "Vision Express",
-        "salary_min": 30902.39,
-        "salary_max": 30902.39,
-        "days_on_market": 3
+        "days_on_market": 4
       },
       {
         "title": "Retail Sales Advisor - Bristol",
         "company": "Sky",
         "salary_min": 28177.0,
         "salary_max": 28177.0,
-        "days_on_market": 4
-      },
-      {
-        "title": "Food & Beverage Assistant / Waiter / Waitress",
-        "company": "Thornbury Castle",
-        "salary_min": 25017.26,
-        "salary_max": 25017.26,
-        "days_on_market": 4
+        "days_on_market": 5
       },
       {
         "title": "Retail Security Officer",
         "company": "Bardwood",
         "salary_min": 28246.0,
         "salary_max": 28246.0,
-        "days_on_market": 4
+        "days_on_market": 5
+      },
+      {
+        "title": "Food & Beverage Assistant / Waiter / Waitress",
+        "company": "Thornbury Castle",
+        "salary_min": 25017.26,
+        "salary_max": 25017.26,
+        "days_on_market": 5
       },
       {
         "title": "Bristol Hospitality & Retail",
         "company": "Arc Hospitality",
         "salary_min": 25256.6,
         "salary_max": 25256.6,
-        "days_on_market": 5
-      },
-      {
-        "title": "Retail Security Officer",
-        "company": "OCS Group",
-        "salary_min": 27248.0,
-        "salary_max": 27248.0,
         "days_on_market": 6
       },
       {
@@ -3953,48 +3960,48 @@
         "company": "Bardwood Support Services Limited",
         "salary_min": 28246.0,
         "salary_max": 28246.0,
-        "days_on_market": 6
+        "days_on_market": 7
+      },
+      {
+        "title": "Retail Security Officer",
+        "company": "OCS Group",
+        "salary_min": 27248.0,
+        "salary_max": 27248.0,
+        "days_on_market": 7
       },
       {
         "title": "Retail Security Officer",
         "company": "Bardwood",
         "salary_min": 28246.0,
         "salary_max": 28246.0,
-        "days_on_market": 7
-      },
-      {
-        "title": "Waiter/Waitress",
-        "company": "Pizza Express",
-        "salary_min": 18720.0,
-        "salary_max": 35796.0,
-        "days_on_market": 7
+        "days_on_market": 8
       },
       {
         "title": "Full Time Server/Waiter/Waitress - Bella Italia Bristol Filton",
         "company": "Big Table Group",
         "salary_min": 0.0,
         "salary_max": 26436.0,
-        "days_on_market": 7
+        "days_on_market": 8
+      },
+      {
+        "title": "Waiter/Waitress",
+        "company": "Pizza Express",
+        "salary_min": 18720.0,
+        "salary_max": 35796.0,
+        "days_on_market": 8
       },
       {
         "title": "Hotel Sales Office Manager",
         "company": "James Lake Hospitality Ltd",
         "salary_min": 40000.0,
         "salary_max": 40000.0,
-        "days_on_market": 8
+        "days_on_market": 9
       },
       {
         "title": "Sports & Retail Manager",
         "company": "Mad Swans",
         "salary_min": 37760.6,
         "salary_max": 37760.6,
-        "days_on_market": 8
-      },
-      {
-        "title": "Retail security officer",
-        "company": "Bardwood",
-        "salary_min": 32489.0,
-        "salary_max": 32489.0,
         "days_on_market": 9
       },
       {
@@ -4002,41 +4009,41 @@
         "company": "Thornbury Castle",
         "salary_min": 28435.73,
         "salary_max": 28435.73,
-        "days_on_market": 9
-      },
-      {
-        "title": "Sports & Retail Manager",
-        "company": "Mad Swans",
-        "salary_min": 44999.0,
-        "salary_max": 44999.0,
-        "days_on_market": 11
+        "days_on_market": 10
       },
       {
         "title": "Retail security officer",
-        "company": "Bardwood Support Services Limited",
+        "company": "Bardwood",
         "salary_min": 32489.0,
         "salary_max": 32489.0,
-        "days_on_market": 11
-      },
-      {
-        "title": "Retail Regional Manager",
-        "company": "Lovisa",
-        "salary_min": 37895.92,
-        "salary_max": 37895.92,
-        "days_on_market": 11
+        "days_on_market": 10
       },
       {
         "title": "Retail Brand Ambassador",
         "company": "Thorn Baker Group",
         "salary_min": 26436.0,
         "salary_max": 26436.0,
-        "days_on_market": 11
+        "days_on_market": 12
       },
       {
-        "title": "Retail Security Officer",
+        "title": "Sports & Retail Manager",
+        "company": "Mad Swans",
+        "salary_min": 44999.0,
+        "salary_max": 44999.0,
+        "days_on_market": 12
+      },
+      {
+        "title": "Retail Regional Manager",
+        "company": "Lovisa",
+        "salary_min": 37895.92,
+        "salary_max": 37895.92,
+        "days_on_market": 12
+      },
+      {
+        "title": "Retail security officer",
         "company": "Bardwood Support Services Limited",
-        "salary_min": 27248.0,
-        "salary_max": 27248.0,
+        "salary_min": 32489.0,
+        "salary_max": 32489.0,
         "days_on_market": 12
       },
       {
@@ -4044,20 +4051,6 @@
         "company": "Avon & Wiltshire Mental Health Partnership NHS Trust",
         "salary_min": 22406.83,
         "salary_max": 22406.83,
-        "days_on_market": 12
-      },
-      {
-        "title": "HGV Class 1 Driver - Retail Store Deliveries",
-        "company": "Pure Staff Driving",
-        "salary_min": 40040.0,
-        "salary_max": 44865.0,
-        "days_on_market": 13
-      },
-      {
-        "title": "Band 2 General Hotel Services Assistant (GHSA) - Bristol",
-        "company": "Avon and Wiltshire Mental Health Partnership NHS Trust",
-        "salary_min": 25272.0,
-        "salary_max": 25272.0,
         "days_on_market": 13
       },
       {
@@ -4068,17 +4061,31 @@
         "days_on_market": 13
       },
       {
+        "title": "Retail Security Officer",
+        "company": "Bardwood Support Services Limited",
+        "salary_min": 27248.0,
+        "salary_max": 27248.0,
+        "days_on_market": 14
+      },
+      {
+        "title": "HGV Class 1 Driver - Retail Store Deliveries",
+        "company": "Pure Staff Driving",
+        "salary_min": 40040.0,
+        "salary_max": 44865.0,
+        "days_on_market": 14
+      },
+      {
+        "title": "Band 2 General Hotel Services Assistant (GHSA) - Bristol",
+        "company": "Avon and Wiltshire Mental Health Partnership NHS Trust",
+        "salary_min": 25272.0,
+        "salary_max": 25272.0,
+        "days_on_market": 14
+      },
+      {
         "title": "Retail Assistant Manager",
         "company": "Zachary Daniels Ltd",
         "salary_min": 30000.0,
         "salary_max": 30000.0,
-        "days_on_market": 13
-      },
-      {
-        "title": "Server/Waiter/Waitress - Bella Italia Bristol Cribbs",
-        "company": "Big Table Group",
-        "salary_min": 0.0,
-        "salary_max": 26436.0,
         "days_on_market": 14
       },
       {
@@ -4086,83 +4093,90 @@
         "company": "Zachary Daniels Recruitment",
         "salary_min": 28000.0,
         "salary_max": 30000.0,
-        "days_on_market": 14
+        "days_on_market": 15
+      },
+      {
+        "title": "Server/Waiter/Waitress - Bella Italia Bristol Cribbs",
+        "company": "Big Table Group",
+        "salary_min": 0.0,
+        "salary_max": 26436.0,
+        "days_on_market": 15
       },
       {
         "title": "Retail security officer",
         "company": "Bardwood Support Services Limited",
         "salary_min": 32489.0,
         "salary_max": 32489.0,
-        "days_on_market": 15
+        "days_on_market": 16
       },
       {
         "title": "Customer Service Coordinator",
         "company": "Vistry Homes Ltd",
         "salary_min": 33154.72,
         "salary_max": 33154.72,
-        "days_on_market": 15
+        "days_on_market": 16
       },
       {
         "title": "Customer Service Coordinator",
         "company": "Vistry Group",
         "salary_min": 0.0,
         "salary_max": 41.0,
-        "days_on_market": 16
+        "days_on_market": 17
       },
       {
         "title": "Customer Service Coordinator",
         "company": "Vistry Group PLC",
         "salary_min": 31851.45,
         "salary_max": 31851.45,
-        "days_on_market": 16
+        "days_on_market": 17
       },
       {
         "title": "Retail Security Officer",
         "company": "Bardwood Support Services Limited",
         "salary_min": 27248.0,
         "salary_max": 27248.0,
-        "days_on_market": 17
+        "days_on_market": 18
       },
       {
         "title": "Retail Sales Assistant",
         "company": "American Golf",
         "salary_min": 28000.0,
         "salary_max": 28000.0,
-        "days_on_market": 18
+        "days_on_market": 19
       },
       {
         "title": "HGV Class 1 Driver - Afternoon Trunking & Retail Deliveries",
         "company": "Pure Staff Driving",
         "salary_min": 40040.0,
         "salary_max": 44865.0,
-        "days_on_market": 20
+        "days_on_market": 21
       },
       {
         "title": "Retail Branch & Transfer Manager",
         "company": "WeBuyAnyCar",
         "salary_min": 16920.0,
         "salary_max": 16920.0,
-        "days_on_market": 21
+        "days_on_market": 22
       },
       {
-        "title": "Retail Assistant Manager",
-        "company": "American Golf",
-        "salary_min": 34999.0,
-        "salary_max": 34999.0,
-        "days_on_market": 22
+        "title": "Retail Branch & Transfer Manager",
+        "company": "WeBuyAnyCar",
+        "salary_min": 16920.0,
+        "salary_max": 16920.0,
+        "days_on_market": 23
       },
       {
         "title": "Retail Branch & Transfer Manager",
         "company": "WeBuyAnyCar",
         "salary_min": 28200.0,
         "salary_max": 28200.0,
-        "days_on_market": 22
+        "days_on_market": 23
       },
       {
-        "title": "Elite Retail Security Officer",
-        "company": "Staffline",
-        "salary_min": 34528.0,
-        "salary_max": 34528.0,
+        "title": "Retail Assistant Manager",
+        "company": "American Golf",
+        "salary_min": 34999.0,
+        "salary_max": 34999.0,
         "days_on_market": 23
       },
       {
@@ -4170,20 +4184,20 @@
         "company": "Harding+",
         "salary_min": 27636.52,
         "salary_max": 27636.52,
-        "days_on_market": 23
+        "days_on_market": 24
+      },
+      {
+        "title": "Elite Retail Security Officer",
+        "company": "Staffline",
+        "salary_min": 34528.0,
+        "salary_max": 34528.0,
+        "days_on_market": 24
       },
       {
         "title": "Retail Sales Assistant",
         "company": "Cotton Traders",
         "salary_min": 26436.0,
         "salary_max": 26436.0,
-        "days_on_market": 24
-      },
-      {
-        "title": "Waiter/Waitress - fixed term contract",
-        "company": "Pizza Express",
-        "salary_min": 18720.0,
-        "salary_max": 35796.0,
         "days_on_market": 25
       },
       {
@@ -4191,48 +4205,48 @@
         "company": "Yours Clothing",
         "salary_min": 26832.0,
         "salary_max": 26832.0,
-        "days_on_market": 25
+        "days_on_market": 26
+      },
+      {
+        "title": "Waiter/Waitress - fixed term contract",
+        "company": "Pizza Express",
+        "salary_min": 18720.0,
+        "salary_max": 35796.0,
+        "days_on_market": 26
       },
       {
         "title": "Retail Area Support Officer",
         "company": "OCS Group",
         "salary_min": 27248.0,
         "salary_max": 27248.0,
-        "days_on_market": 26
+        "days_on_market": 27
       },
       {
         "title": "Retail Security Officer",
         "company": "Bardwood",
         "salary_min": 27060.0,
         "salary_max": 27060.0,
-        "days_on_market": 31
+        "days_on_market": 32
       },
       {
         "title": "Retail Security Officer",
         "company": "Staffline Operations",
         "salary_min": 30368.0,
         "salary_max": 33280.0,
-        "days_on_market": 31
+        "days_on_market": 32
       },
       {
         "title": "Retail Assistant",
         "company": "Virgin Media O2",
         "salary_min": 27976.0,
         "salary_max": 27976.0,
-        "days_on_market": 36
+        "days_on_market": 37
       },
       {
         "title": "Retail Assistant",
         "company": "Iceland Food Group",
         "salary_min": 24128.0,
         "salary_max": 26436.0,
-        "days_on_market": 37
-      },
-      {
-        "title": "Retail Security Officer",
-        "company": "Staffline Operations",
-        "salary_min": 33280.0,
-        "salary_max": 33280.0,
         "days_on_market": 38
       },
       {
@@ -4243,25 +4257,32 @@
         "days_on_market": 39
       },
       {
+        "title": "Retail Security Officer",
+        "company": "Staffline Operations",
+        "salary_min": 33280.0,
+        "salary_max": 33280.0,
+        "days_on_market": 40
+      },
+      {
         "title": "Retail Assistant - M&S",
         "company": "Compass UK & Ireland",
         "salary_min": 26520.0,
         "salary_max": 26520.0,
-        "days_on_market": 50
+        "days_on_market": 51
       },
       {
         "title": "Retail security officer",
         "company": "Bardwood",
         "salary_min": 32489.0,
         "salary_max": 32489.0,
-        "days_on_market": 54
+        "days_on_market": 55
       },
       {
         "title": "Customer Service Engineering Degree Apprenticeship",
         "company": "Airbus",
         "salary_min": 23245.0,
         "salary_max": 23245.0,
-        "days_on_market": 59
+        "days_on_market": 60
       }
     ]
   }
